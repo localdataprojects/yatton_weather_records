@@ -371,13 +371,8 @@ export function renderOverview(root, ctx, data) {
         { label: "Warmest day ever", value: formatTemp(k.warm_c, imperial), subtext: k.warm_sub },
         { label: "Coldest night ever", value: formatTemp(k.cold_c, imperial), subtext: k.cold_sub },
         { label: "Wettest day ever", value: formatRain(k.wet_mm, imperial), subtext: wetSub },
-        {
-          label: `${k.n_complete_rain_years}-year archive mean rainfall`,
-          value: formatRain(k.mean_ann_rain_mm, imperial, { decimals: imperial ? 2 : 0 }),
-          subtext: "Complete calendar years",
-        },
       ],
-      3
+      4
     )
   );
 
@@ -441,7 +436,7 @@ export function renderOverview(root, ctx, data) {
     buildAnnualRainfallTrendChart(annBase, { source: "garden", imperial }),
     {
       note: incompleteRain.length
-        ? `Annual totals omit incomplete years: ${incompleteRain.join(", ")}. Compare the 1991–2020 baseline line above with the full-archive mean card.`
+        ? `Annual totals omit incomplete years: ${incompleteRain.join(", ")}.`
         : "",
     }
   );

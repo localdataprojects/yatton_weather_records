@@ -2936,8 +2936,6 @@ def _render_overview(
         use_gap_fill=False,
         use_modelled_gaps=use_modelled_gaps,
     )
-    complete_rain_yrs = ann_local[ann_local["passes_rain_year"].astype(bool)]["precip_mm"].dropna()
-    avg_ann_rain = float(complete_rain_yrs.mean()) if not complete_rain_yrs.empty else None
     logged_days = _count_logged_days(merged)
 
     warm_row = (
@@ -2987,13 +2985,8 @@ def _render_overview(
             else "—",
             "subtext": wet_sub,
         },
-        {
-            "label": f"{len(complete_rain_yrs)}-year archive mean rainfall",
-            "value": rc.format_rain(avg_ann_rain, imperial, decimals=2 if imperial else 0),
-            "subtext": "Complete calendar years",
-        },
     ]
-    render_metric_grid(tiles, columns=3)
+    render_metric_grid(tiles, columns=4)
 
     if st.button("On this day", key="ov_otd", **_stretch_kwargs(st.button)):
         cand = _resolve_on_this_day_target(date.today(), min_date, max_date)
@@ -3063,11 +3056,7 @@ def _render_overview(
     ]
     if incomplete_rain_years:
         yr_labels = [str(y) for y in incomplete_rain_years]
-        st.caption(
-            "Annual totals omit incomplete years: "
-            + ", ".join(yr_labels)
-            + ". Compare the 1991–2020 baseline line above with the full-archive mean card."
-        )
+        st.caption("Annual totals omit incomplete years: " + ", ".join(yr_labels) + ".")
 
     show_plotly_chart(
         build_annual_metric_trend_chart(ann_local, "temp_max_c", imperial=imperial),
