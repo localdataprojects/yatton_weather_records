@@ -1,0 +1,58 @@
+#!/usr/bin/env bash
+# Block accidental staging of secrets, temp files, local-only folders, and oversized blobs.
+
+set -euo pipefail
+
+MAX_BYTES="${PRE_COMMIT_MAX_BYTES:-10000000}"
+errors=0
+
+if ! [[ "$MAX_BYTES" =~ ^[0-9]+$ ]]; then
+    echo "pre-commit error: PRE_COMMIT_MAX_BYTES must be a non-negative integer (got '$MAX_BYTES')." >&2
+    exit 1
+fi
+
+staged_list="$(mktemp)"
+trap 'rm -f "$staged_list"' EXIT
+git diff --cached --name-only -z --diff-filter=ACMR > "$staged_list"
+
+while IFS= read -r -d '' file; do
+    # Block .env and .env.* secrets (allow .env.example)
+    base="$(basename -- "$file")"
+    if [[ "$base" == ".env" || ( "$base" == .env.* && "$base" != ".env.example" ) ]]; then
+        echo "pre-commit blocked (secret/env file): $file" >&2
+        errors=1
+        continue
+    fi
+
+    # Block leftover temporary files
+    case "$file" in
+        *.part|*.tmp)
+            echo "pre-commit blocked (temporary file): $file" >&2
+            errors=1
+            continue
+            ;;
+    esac
+
+    # Block force-added local-only directories
+    case "$file" in
+        dev/*|raw_data/*|example_data/*|.venv/*)
+            echo "pre-commit blocked (local-only directory): $file" >&2
+            errors=1
+            continue
+            ;;
+    esac
+
+    # Block oversized staged blobs
+    blob_size="$(git cat-file -s ":$file" 2>/dev/null || echo 0)"
+    if [[ "$blob_size" -gt "$MAX_BYTES" ]]; then
+        size_mb="$(awk -v b="$blob_size" 'BEGIN { printf "%.2f", b / 1000000 }')"
+        limit_mb="$(awk -v b="$MAX_BYTES" 'BEGIN { printf "%.2f", b / 1000000 }')"
+        echo "pre-commit blocked (file too large: ${size_mb} MB > ${limit_mb} MB limit): $file" >&2
+        errors=1
+    fi
+done < "$staged_list"
+
+if [[ "$errors" -ne 0 ]]; then
+    echo "Unstage the flagged file(s) with 'git restore --staged <file>' before committing." >&2
+    exit 1
+fi

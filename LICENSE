@@ -1,0 +1,29 @@
+Licence notice — yatton_weather_records
+Copyright (c) 2026 localdataprojects.
+
+Local weather observations and documentation — All Rights Reserved
+-----------------------------------------------------------------
+The original local garden weather station records (in data/local/, excluding
+third-party Open-Meteo data and Open-Meteo-derived values noted below) and
+project documentation (docs/, README.md) are copyright (c) 2026 localdataprojects.
+All rights are reserved. They are published here for viewing and personal
+reference only; no permission is granted to redistribute, republish, or use
+them commercially without prior written consent.
+
+Source code
+-----------
+No open-source licence has been selected for the repository source code yet
+(scripts/, site/, tests/). All rights remain reserved until this file is
+replaced with a chosen code licence (for example MIT or GPL-3.0).
+
+Third-party open data and software
+----------------------------------
+Code licences and data licences are separate. External reference weather data
+in data/open_meteo/yatton.csv (and Open-Meteo-derived values used in derived
+tables and visualisations) is provided by Open-Meteo.com under Creative Commons
+Attribution 4.0 International (CC BY 4.0), incorporating Copernicus Climate
+Change Service (ERA5) and ECMWF (IFS) information. Third-party Python and
+JavaScript dependencies remain under their own upstream licences.
+
+See ATTRIBUTION.md for full data-source, model, modification, and dependency
+attribution notices.

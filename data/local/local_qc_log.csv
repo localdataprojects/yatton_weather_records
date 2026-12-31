@@ -1,0 +1,79 @@
+category,key,count,detail
+ingest_event,approved_recovery_selected,4,full_archive
+ingest_event,date_rekeyed_approved,31,full_archive
+ingest_event,excluded_duplicate_v3,1,full_archive
+ingest_event,excluded_file,840,full_archive
+ingest_event,footer_known,3822,full_archive
+ingest_event,footer_unlabelled_row,546,full_archive
+ingest_event,repeat_row,2010,full_archive
+ingest_event,sentinel_temp_missing,1384,full_archive
+ingest_event,spillover_row_dropped,306,full_archive
+ingest_event,trace_row,3752,full_archive
+ingest_event,trailing_unrecorded_dropped,13,full_archive
+ingest_event,value_override_approved,4,full_archive
+qc_flag,accumulated_precip_suspect,13,layer1_daily_qc
+qc_flag,extreme_vs_reanalysis,141,layer1_daily_qc
+qc_flag,ok,10573,layer1_daily_qc
+qc_flag,repeat_entry,2010,layer1_daily_qc
+qc_flag,sentinel_missing_temp,1371,layer1_daily_qc
+qc_flag,trace,3752,layer1_daily_qc
+qc_flag,typo_suspect,308,layer1_daily_qc
+method_era,era_1_xls_bool_lower,13818,days_on_spine
+method_era,era_2a_ods_bool,31,days_on_spine
+method_era,era_2b_xls_bool_upper,30,days_on_spine
+method_era,era_2c_ods_num,31,days_on_spine
+method_era,era_2d_xls_bool_upper,31,days_on_spine
+method_era,era_3_xls_mixed_bool_num,2666,days_on_spine
+notable_excluded_duplicate_v3,2006-02,1,file=2006-02-weather entry v3.xls; Gate A confirmed: duplicate copy of 2006-03-weather entry v3.xls (identical Min/Max/Rainfall and 2006-03-xx dates).
+notable_approved_recovery_selected,1997-01,1,file=1997-01-weather entry v2.xls; provenance=v2_fallback; Gate A approved exception to Guardrail 1: missing V3 file; all 3 archive copies (v2/v1) identical.
+notable_approved_recovery_selected,2006-02,1,file=2006-02-weather entry v2.xls; provenance=v2_fallback; Gate A approved exception to Guardrail 1: V3 file duplicates 2006-03; both v2 archive copies byte-identical with genuine Feb 2006 data.
+notable_approved_recovery_selected,2019-05,1,file=2019-05-weather entry v3.ods; provenance=v3_ods_archive; Gate A approved: complete V3 workbook saved in .ods format during 2019 LibreOffice transition.
+notable_approved_recovery_selected,2019-07,1,file=2019-07-weather entry v3.ods; provenance=v3_ods_archive; Gate A approved: complete V3 workbook saved in .ods format during 2019 LibreOffice transition (uses numeric 0/1 flags).
+notable_value_override_approved,1997-07-17,1,file=1997-07-weather entry v3.xls; field=trace; from=TRUE; to=False; Approved trace/rain conflict resolution: rainfall of 0.04 in (1.02 mm) actually occurred; cleared trace flag while preserving raw entry verbatim.
+notable_date_rekeyed_approved,2004-05-01,1,file=2004-05-weather entry v3.xls; from=2005-05-01; to=2004-05-01; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-02,1,file=2004-05-weather entry v3.xls; from=2005-05-02; to=2004-05-02; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-03,1,file=2004-05-weather entry v3.xls; from=2005-05-03; to=2004-05-03; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-04,1,file=2004-05-weather entry v3.xls; from=2005-05-04; to=2004-05-04; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-05,1,file=2004-05-weather entry v3.xls; from=2005-05-05; to=2004-05-05; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-06,1,file=2004-05-weather entry v3.xls; from=2005-05-06; to=2004-05-06; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-07,1,file=2004-05-weather entry v3.xls; from=2005-05-07; to=2004-05-07; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-08,1,file=2004-05-weather entry v3.xls; from=2005-05-08; to=2004-05-08; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-09,1,file=2004-05-weather entry v3.xls; from=2005-05-09; to=2004-05-09; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-10,1,file=2004-05-weather entry v3.xls; from=2005-05-10; to=2004-05-10; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-11,1,file=2004-05-weather entry v3.xls; from=2005-05-11; to=2004-05-11; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-12,1,file=2004-05-weather entry v3.xls; from=2005-05-12; to=2004-05-12; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-13,1,file=2004-05-weather entry v3.xls; from=2005-05-13; to=2004-05-13; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-14,1,file=2004-05-weather entry v3.xls; from=2005-05-14; to=2004-05-14; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-15,1,file=2004-05-weather entry v3.xls; from=2005-05-15; to=2004-05-15; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-16,1,file=2004-05-weather entry v3.xls; from=2005-05-16; to=2004-05-16; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-17,1,file=2004-05-weather entry v3.xls; from=2005-05-17; to=2004-05-17; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-18,1,file=2004-05-weather entry v3.xls; from=2005-05-18; to=2004-05-18; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-19,1,file=2004-05-weather entry v3.xls; from=2005-05-19; to=2004-05-19; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-20,1,file=2004-05-weather entry v3.xls; from=2005-05-20; to=2004-05-20; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-21,1,file=2004-05-weather entry v3.xls; from=2005-05-21; to=2004-05-21; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-22,1,file=2004-05-weather entry v3.xls; from=2005-05-22; to=2004-05-22; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-23,1,file=2004-05-weather entry v3.xls; from=2005-05-23; to=2004-05-23; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-24,1,file=2004-05-weather entry v3.xls; from=2005-05-24; to=2004-05-24; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-25,1,file=2004-05-weather entry v3.xls; from=2005-05-25; to=2004-05-25; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-26,1,file=2004-05-weather entry v3.xls; from=2005-05-26; to=2004-05-26; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-27,1,file=2004-05-weather entry v3.xls; from=2005-05-27; to=2004-05-27; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-28,1,file=2004-05-weather entry v3.xls; from=2005-05-28; to=2004-05-28; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-29,1,file=2004-05-weather entry v3.xls; from=2005-05-29; to=2004-05-29; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-30,1,file=2004-05-weather entry v3.xls; from=2005-05-30; to=2004-05-30; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_date_rekeyed_approved,2004-05-31,1,file=2004-05-weather entry v3.xls; from=2005-05-31; to=2004-05-31; Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls.
+notable_value_override_approved,2011-02-04,1,"file=2011-02-weather entry v3.xls; field=temp_max; from=42; to=52F; Approved typo correction: all three source copies record Min=47 F, Max=42 F; corrected Max from 42 F to 52 F (11.11 C) while preserving raw entry verbatim."
+notable_value_override_approved,2022-12-05,1,file=2022-12-weather entry v3.xls; field=trace; from=TRUE; to=False; Approved trace/rain conflict resolution: rainfall of 0.02 in (0.51 mm) actually occurred; cleared trace flag while preserving raw entry verbatim.
+notable_value_override_approved,2023-09-26,1,file=2023-09-weather entry v3.xls; field=trace; from=TRUE; to=False; Approved trace/rain conflict resolution: rainfall of 0.39 in (9.91 mm) actually occurred; cleared trace flag while preserving raw entry verbatim.
+notable_trailing_unrecorded_dropped,2026-12-31,1,file=2026-12-weather entry v3.xls; partial_latest_month_unrecorded_0_0
+notable_trailing_unrecorded_dropped,2026-12-30,1,file=2026-12-weather entry v3.xls; partial_latest_month_unrecorded_0_0
+notable_trailing_unrecorded_dropped,2026-12-29,1,file=2026-12-weather entry v3.xls; partial_latest_month_unrecorded_0_0
+notable_trailing_unrecorded_dropped,2026-12-28,1,file=2026-12-weather entry v3.xls; partial_latest_month_unrecorded_0_0
+notable_trailing_unrecorded_dropped,2026-12-27,1,file=2026-12-weather entry v3.xls; partial_latest_month_unrecorded_0_0
+notable_trailing_unrecorded_dropped,2026-12-26,1,file=2026-12-weather entry v3.xls; partial_latest_month_unrecorded_0_0
+notable_trailing_unrecorded_dropped,2026-12-25,1,file=2026-12-weather entry v3.xls; partial_latest_month_unrecorded_0_0
+notable_trailing_unrecorded_dropped,2026-12-24,1,file=2026-12-weather entry v3.xls; partial_latest_month_unrecorded_0_0
+notable_trailing_unrecorded_dropped,2026-12-23,1,file=2026-12-weather entry v3.xls; partial_latest_month_unrecorded_0_0
+notable_trailing_unrecorded_dropped,2026-12-22,1,file=2026-12-weather entry v3.xls; partial_latest_month_unrecorded_0_0
+notable_trailing_unrecorded_dropped,2026-12-21,1,file=2026-12-weather entry v3.xls; partial_latest_month_unrecorded_0_0
+notable_trailing_unrecorded_dropped,2026-12-20,1,file=2026-12-weather entry v3.xls; partial_latest_month_unrecorded_0_0
+notable_trailing_unrecorded_dropped,2026-12-19,1,file=2026-12-weather entry v3.xls; partial_latest_month_unrecorded_0_0

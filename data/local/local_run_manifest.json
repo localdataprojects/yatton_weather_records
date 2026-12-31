@@ -1,0 +1,3366 @@
+{
+  "generated_at_utc": "2026-12-30T18:46:12Z",
+  "git_commit": "1acbc3af31fb9b8e2696933db98526455373f826",
+  "packages": {
+    "python": "3.12.3",
+    "pandas": "3.0.6",
+    "numpy": "2.6.0",
+    "xlrd": "2.0.1",
+    "openpyxl": "not_installed"
+  },
+  "cli_command": "run_pipeline.py --config scripts/pipeline_config.json",
+  "config_sha256": "09cd07ecd72c143515ac4b61028b61f804159307ffccfac0cefe26b6c8f33661",
+  "ingested_source_count": 546,
+  "ingested_sources": [
+    {
+      "year_month": "1981-07",
+      "source_file": "1981-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "372ad855fe92affc535b65a7c2fb1ac5e51dda04f5ea85f7c81ee5884a07d3b2"
+    },
+    {
+      "year_month": "1981-08",
+      "source_file": "1981-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "96e717e572cd1ffe085dac0c71158f9afb6d181084dd3bfda25478f96bac8125"
+    },
+    {
+      "year_month": "1981-09",
+      "source_file": "1981-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "6a6bcca477a6bf4ab7a1960a8543fb40ff0abbef3539f5692647e72e1db48632"
+    },
+    {
+      "year_month": "1981-10",
+      "source_file": "1981-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "cfc00e1bbe5c78b44b2932383e816c2734ae1fa8b36accb907ac538d913f3568"
+    },
+    {
+      "year_month": "1981-11",
+      "source_file": "1981-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c19e753e21ecabd7f048463adeef66431eacc8348d6a43c06e74a6b2e58b9a1e"
+    },
+    {
+      "year_month": "1981-12",
+      "source_file": "1981-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1dc3f15d8697c2c880712ce9574e61a69e94a83b7e7bf3abf457e340f539ca26"
+    },
+    {
+      "year_month": "1982-01",
+      "source_file": "1982-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4f8470c857bd2f909557bb45c27554bdd0cc81ee961ee9b1c8f5fd37abb14829"
+    },
+    {
+      "year_month": "1982-02",
+      "source_file": "1982-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "3ffb5cf5bdec669d711ae5e75e8c8dbe831d4515da65794a86f018dfce2f4abe"
+    },
+    {
+      "year_month": "1982-03",
+      "source_file": "1982-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4ece131a021b2cac15543137785a6c6c31f573f88b460f297e39e6fa67f6d11d"
+    },
+    {
+      "year_month": "1982-04",
+      "source_file": "1982-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "cf411a8a98d18a9bb01b1948a930f361dbd45c42930c288c37d3129d5d7f3eff"
+    },
+    {
+      "year_month": "1982-05",
+      "source_file": "1982-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1f43178ea51c19a79d004517955a622911bc2060e0c08c33e56f874c4d8fae36"
+    },
+    {
+      "year_month": "1982-06",
+      "source_file": "1982-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4ad63995456afcfa5a4f321e6f5792fee043176fe3c199310ff03ed1634707d6"
+    },
+    {
+      "year_month": "1982-07",
+      "source_file": "1982-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "96d737895e312919100c6728c51f63d6ebe987eed70e084e66cf8ed230728d3b"
+    },
+    {
+      "year_month": "1982-08",
+      "source_file": "1982-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "eae4ff36bb5cada88ae2aa9e1611c795b919d1504e870fa56a3071c3586493ef"
+    },
+    {
+      "year_month": "1982-09",
+      "source_file": "1982-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "961da481dcfe3505050fe27de3bdad662a21af9f2bf9553d237474786c26755f"
+    },
+    {
+      "year_month": "1982-10",
+      "source_file": "1982-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "312ae5cd62f46d15454a8ab7c77b0d64d011c609b409f2d695e57acd945579b8"
+    },
+    {
+      "year_month": "1982-11",
+      "source_file": "1982-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ad4a4cbf0b2284ddad2878821fdb41dc4e6743569f3ac847c8d6479d51932e04"
+    },
+    {
+      "year_month": "1982-12",
+      "source_file": "1982-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "097bcb1bed5df9ad7a5053582bf0eae2fd439540787b96e54fb131d4991593c0"
+    },
+    {
+      "year_month": "1983-01",
+      "source_file": "1983-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e0522a698cbb773b55233cfc80fd24ac502d0d4c31d9ab796532d27b84804606"
+    },
+    {
+      "year_month": "1983-02",
+      "source_file": "1983-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "413b9cd6465ab578a8b3da187248c65a9215e237be967ae4e8e27c309ed8e127"
+    },
+    {
+      "year_month": "1983-03",
+      "source_file": "1983-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "0ec321743b9d6d36a21d2002cb70f6e200805b5f4792795bc305c4f4ba2e4ee5"
+    },
+    {
+      "year_month": "1983-04",
+      "source_file": "1983-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1aaf025a288c3f97718df6d81212227da0f9aa23be1e44c9646da21d417b044c"
+    },
+    {
+      "year_month": "1983-05",
+      "source_file": "1983-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4c3d164ac74aeb15933b6017a6539526810dd5e9322a10c95a4909c52329242c"
+    },
+    {
+      "year_month": "1983-06",
+      "source_file": "1983-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "457927be944dfa750c2b04a9d691053f762cbe2b7e87cf4ab6164a69b227bc55"
+    },
+    {
+      "year_month": "1983-07",
+      "source_file": "1983-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "abb339e7302ae102482ed11215c698f0de3af2d450bdd0588c5aa40ad9b09ba1"
+    },
+    {
+      "year_month": "1983-08",
+      "source_file": "1983-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "46e379f60461d7672e29f7fb3b4c3f93a61e8a1b391ee1ffefa1fc9ab5d08cfa"
+    },
+    {
+      "year_month": "1983-09",
+      "source_file": "1983-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "efe781cd853a6d16cf563d63b10ab353c6fed08c5286009021b20ad147a0a070"
+    },
+    {
+      "year_month": "1983-10",
+      "source_file": "1983-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "febe148ec4e9fb219767005fe02c9c9c886b36ecbab85ae265394aab33b22cb6"
+    },
+    {
+      "year_month": "1983-11",
+      "source_file": "1983-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "13b2e343afcd4262a491758cd818ee3c5b8d1bb290c568c6fe91ec065254439a"
+    },
+    {
+      "year_month": "1983-12",
+      "source_file": "1983-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "a91b77fb9556744eb33a79fba4a76b3406d8fcc1c288dda9e0a7e238e193962b"
+    },
+    {
+      "year_month": "1984-01",
+      "source_file": "1984-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "6159e9ec49fc46d6c61a20efb3711debf72b080d63cc7de4cda57c92e100562c"
+    },
+    {
+      "year_month": "1984-02",
+      "source_file": "1984-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "50063a590ce2719244dc1d9aadc3cd70997050c36ece8ae702d0b7614f329bac"
+    },
+    {
+      "year_month": "1984-03",
+      "source_file": "1984-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "56f550565233ac4c96726720ff3b69e2d4231dde06e6dba6383fc64911d9db34"
+    },
+    {
+      "year_month": "1984-04",
+      "source_file": "1984-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "68163005b97acdd788ec359d5021b37d8853db5fd9fcd6ad8679a2434d52d5d1"
+    },
+    {
+      "year_month": "1984-05",
+      "source_file": "1984-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "9ed77064d762746c70c16969b6b926262b20522613689cd749715ed3b104d86b"
+    },
+    {
+      "year_month": "1984-06",
+      "source_file": "1984-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d0c23580ae7b9a5d9bcdb1240069922e44c3e5b4a4a662de4062dea8ccccce2c"
+    },
+    {
+      "year_month": "1984-07",
+      "source_file": "1984-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "fc7b76c74e344ea23f241192e37c9f731ee3a08252fc4d752224bdf12a5144f9"
+    },
+    {
+      "year_month": "1984-08",
+      "source_file": "1984-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "cf9477ebacdb02b42156fc04dad8dc9c90d3a5f60ee578b4e6e540678febfa54"
+    },
+    {
+      "year_month": "1984-09",
+      "source_file": "1984-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "fae8a2fad846b4329e9fe198778dccbf5a8e07dbc1ae990aed012635c29cbc56"
+    },
+    {
+      "year_month": "1984-10",
+      "source_file": "1984-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "8814c3d9af28f25bdef1b457b8136d9e2131cd9ebc00802f6d94c00c4c95c9a9"
+    },
+    {
+      "year_month": "1984-11",
+      "source_file": "1984-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5c492bcfd8765a0cea8b69db82b60e4338cd7658caad52348ae06924049be0fd"
+    },
+    {
+      "year_month": "1984-12",
+      "source_file": "1984-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c56fc496aa3679e8454c4d1896f8aca8a7c15a56c61cb21fea14f10705393d94"
+    },
+    {
+      "year_month": "1985-01",
+      "source_file": "1985-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "3c3163bde14bb23e348438ea34c5a99bb8f7351fcdae2f12fd3ecf46259f7ef5"
+    },
+    {
+      "year_month": "1985-02",
+      "source_file": "1985-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "89f48b4f280f311811e4de5daf09f10add995ae27138a0379aee850bba9f63d2"
+    },
+    {
+      "year_month": "1985-03",
+      "source_file": "1985-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4b22908ea9c042961b5c7ed8bca9d0e0a89063dbe5a341a88a0a42aa7dbcfac5"
+    },
+    {
+      "year_month": "1985-04",
+      "source_file": "1985-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "396b5f741276c8fc73f8e9397a209bf2f151ae9dc2f38c7095e87298ff3f5b5f"
+    },
+    {
+      "year_month": "1985-05",
+      "source_file": "1985-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "855c5d870daabe53023116591b97a1d7df6478d46bc2868cf8b751d05175342a"
+    },
+    {
+      "year_month": "1985-06",
+      "source_file": "1985-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "6869b19ca62be77e4881f06706d693062eab78db03d8582efa33a6edd84dfb21"
+    },
+    {
+      "year_month": "1985-07",
+      "source_file": "1985-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "6ad46f360257c762be5d81ddb743bbca268f3288f6e841d81f5c0464f8f79e4f"
+    },
+    {
+      "year_month": "1985-08",
+      "source_file": "1985-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "a03a2806c674d68d77dc4a8c9270be709dd9b51646634a4d8a6f491a4b685309"
+    },
+    {
+      "year_month": "1985-09",
+      "source_file": "1985-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1b2518154c49cccfdd42dffab03f029498810819f8d0929665b490d3d1e5fa1d"
+    },
+    {
+      "year_month": "1985-10",
+      "source_file": "1985-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4393b13c8456a343746690b11ee338b306c37dd3e5ab5cc9ce384ef3b4a55633"
+    },
+    {
+      "year_month": "1985-11",
+      "source_file": "1985-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c5e9030c312eb29f54af834cbea4fd60e1911b6fee30d2ce9d658c1e6178ce08"
+    },
+    {
+      "year_month": "1985-12",
+      "source_file": "1985-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "fadaabde92bc4b0f62d9f8e2a38635c5b01c671743fd090b2acf3e566fa0a8d8"
+    },
+    {
+      "year_month": "1986-01",
+      "source_file": "1986-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "bc56edbea79f80fbe1499e69e4e089e9903d4549e12047551c448bb19c912c1a"
+    },
+    {
+      "year_month": "1986-02",
+      "source_file": "1986-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ec3497da9a82cfe560ae2c4b89826c8660479a66cb11bb38cc79d7712584a792"
+    },
+    {
+      "year_month": "1986-03",
+      "source_file": "1986-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "77c775b1ba4b6518d3a03008dc37c09818d46f377ec3a55a490b58e7d6cb91a1"
+    },
+    {
+      "year_month": "1986-04",
+      "source_file": "1986-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "6826e5744b7aacf24ce286a7947c05423b1dd421aecdd6a860382111afc30888"
+    },
+    {
+      "year_month": "1986-05",
+      "source_file": "1986-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e16b41ea9cf38ead22ec58e86e723af25adfa4bb8aef75513c4a6dee40bf5a47"
+    },
+    {
+      "year_month": "1986-06",
+      "source_file": "1986-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "06a2b56f7e88021149ba415c7a289345fc78ad3874ff0ac3b55c4ee8163b519c"
+    },
+    {
+      "year_month": "1986-07",
+      "source_file": "1986-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "45629b033f985e243119062f823cb031d36b249f6cc67cda4ef356864c6042ff"
+    },
+    {
+      "year_month": "1986-08",
+      "source_file": "1986-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "89cd35c73279890c6e4556bd4753702b8cb1a85c890d1dc246905fb709c24bd3"
+    },
+    {
+      "year_month": "1986-09",
+      "source_file": "1986-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "20f9ca350c5ee0620e12983581577a5f03f0f380d5e7e608d3b11aba56c6b220"
+    },
+    {
+      "year_month": "1986-10",
+      "source_file": "1986-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "511bdb0fe6d5a6bae405f1cea1a30569a72eab8943b86895df1ffadff37214e8"
+    },
+    {
+      "year_month": "1986-11",
+      "source_file": "1986-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "dc61472e34d1ea961ee71f4ff071d6c11d276deddec9de7c469434e77ed26109"
+    },
+    {
+      "year_month": "1986-12",
+      "source_file": "1986-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "9d777ec1ea16c83a939cc9de82d5f10f46cb5e6848d305adadd347bf140d88ef"
+    },
+    {
+      "year_month": "1987-01",
+      "source_file": "1987-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "35b8aabacff682e489d83d8b8e6fe2621bf638abba4829181a7a1efd115aeee0"
+    },
+    {
+      "year_month": "1987-02",
+      "source_file": "1987-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "828faf35caa2109afcfcdda41a108f1f23841b7a05ee1416bed51b9616b86ac5"
+    },
+    {
+      "year_month": "1987-03",
+      "source_file": "1987-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "43f80447529fe6b966f0afbf3addfb3c8a7af1951c8b88321b9d1a2041a2b8c9"
+    },
+    {
+      "year_month": "1987-04",
+      "source_file": "1987-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "32409a1e5af953cb337c42b4a59068f8ef1e5a5d0d973f973b796aa997b6c2e3"
+    },
+    {
+      "year_month": "1987-05",
+      "source_file": "1987-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "99be682e99ad57329e006b139433fa763b08f189a3edee0c003f97e01a026af9"
+    },
+    {
+      "year_month": "1987-06",
+      "source_file": "1987-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "8b26d630b8d9f85e214b509fe93453b2a08c140d0456ae5a03a03d04e00b2a76"
+    },
+    {
+      "year_month": "1987-07",
+      "source_file": "1987-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e366f524840f4572ca83ca91781d1655b07740ecce8fb634d1279ef2b6020550"
+    },
+    {
+      "year_month": "1987-08",
+      "source_file": "1987-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "42613138047355543a483fb25a667a7c41dcdfa1b6658a621ca50ce727bc6cb7"
+    },
+    {
+      "year_month": "1987-09",
+      "source_file": "1987-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "a2568c34f9b953435b64bfb2088fa132f7fc8105f82a1ab0530ac506e96a01e6"
+    },
+    {
+      "year_month": "1987-10",
+      "source_file": "1987-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f485fe73a62da5ec6caf538ae66a8c48cc6ea2d8f5b269d97371a548aa8061e9"
+    },
+    {
+      "year_month": "1987-11",
+      "source_file": "1987-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "8761b336bcf2c5ba968f314ad4f3c617615d8bc33cbaa1e6b30f026922c6a807"
+    },
+    {
+      "year_month": "1987-12",
+      "source_file": "1987-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "3b6198974d6c589d453a0f994403d5df556fd0755129e5012b5f3e74dc2fc597"
+    },
+    {
+      "year_month": "1988-01",
+      "source_file": "1988-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ef4e8950196995da545975fba0f28e0660ce82324abf9325138f14066168a3b4"
+    },
+    {
+      "year_month": "1988-02",
+      "source_file": "1988-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "3510f64e45218ce7210edf131f238839996a567b97011d62609e1a80b9a5ffa0"
+    },
+    {
+      "year_month": "1988-03",
+      "source_file": "1988-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1f666be4e4a6192b666621c3bf0e2686c4941dda1736a1a314e32d9339c60b0b"
+    },
+    {
+      "year_month": "1988-04",
+      "source_file": "1988-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b8eb1ab19b634d5764f6e56356708a16bfe9d1a43723c707f2fe577e88e97bb2"
+    },
+    {
+      "year_month": "1988-05",
+      "source_file": "1988-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5f8f2e12d6106193efef6d2c7e2077f2dda74e88cbd9e371a9594dd16a2e934e"
+    },
+    {
+      "year_month": "1988-06",
+      "source_file": "1988-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "624544c6b4e1cbd5a03d5254db3f664145454ed8c19590c9140922d128ee8d53"
+    },
+    {
+      "year_month": "1988-07",
+      "source_file": "1988-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5b6b5dd659e216c7e9e42b85b25ac4d404d28ed10d7c5fd8f5a9dba11a1c3324"
+    },
+    {
+      "year_month": "1988-08",
+      "source_file": "1988-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4e15b64f163f48df7e431ddc39e1eb0ab27258dfd67f6535bb06ad18b2489e13"
+    },
+    {
+      "year_month": "1988-09",
+      "source_file": "1988-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e28e74cef297b44098d4e48038bf6017401fac63f9ea0666516c1c8aa2cbb157"
+    },
+    {
+      "year_month": "1988-10",
+      "source_file": "1988-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "18f0a165a33c0424c3e65e72fc11960d4767a9fdf627da2bbaac75d04f5a42de"
+    },
+    {
+      "year_month": "1988-11",
+      "source_file": "1988-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5a1abf59d0ca77ba0fe2dd07e420c3db356a1329d69f25e5c143960a3bb54887"
+    },
+    {
+      "year_month": "1988-12",
+      "source_file": "1988-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c9f5412ecbc8ff9d68980ec6a3f4377eddfa0a48b8a78eb01c37d77c013f07f7"
+    },
+    {
+      "year_month": "1989-01",
+      "source_file": "1989-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "414638ca005fbcdda31a5c6f1213b5f527ed8275882f000a28a1c66a72355c26"
+    },
+    {
+      "year_month": "1989-02",
+      "source_file": "1989-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "668e54383a36798d43e90eca411a7abb3cdcd880015fef7274d0b503e24bf6a3"
+    },
+    {
+      "year_month": "1989-03",
+      "source_file": "1989-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5653acc7bb8de50c9c78418d7a6d8bcdaa427dd0bc80e0fe9977b9fbd8278da7"
+    },
+    {
+      "year_month": "1989-04",
+      "source_file": "1989-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "cc0599057ba91acafde95eda8b6c1f6a42ea3f91a53e69d551b1029bb37ac572"
+    },
+    {
+      "year_month": "1989-05",
+      "source_file": "1989-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f666d1349d2aecc59f04b1fa0eeeea9704026b8c73c137e0117507f6d7fe419f"
+    },
+    {
+      "year_month": "1989-06",
+      "source_file": "1989-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "22de67bc1e952c6c3f05ddb7e52207bee7dc5bc608f81f36a73b412be05cc9b4"
+    },
+    {
+      "year_month": "1989-07",
+      "source_file": "1989-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "a5ec2749385635595b9c3b8df7aea69e81561e7b9d325b563b0c71aeeca3fbdd"
+    },
+    {
+      "year_month": "1989-08",
+      "source_file": "1989-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "6506b6d2fd607b8e5e64629047f8aaecc2fc93e1a0566b708db5051ab2a2a4db"
+    },
+    {
+      "year_month": "1989-09",
+      "source_file": "1989-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e40822782efa3f5a59830ca55c0e2bd7830656f14051831e65e429b0352e938e"
+    },
+    {
+      "year_month": "1989-10",
+      "source_file": "1989-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "da20191568928afe90bb9544ae0e2bea9182318d1d9959fdb57f73809a4e64a6"
+    },
+    {
+      "year_month": "1989-11",
+      "source_file": "1989-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "9a4e65b8e90c495a1b723370a04ee5e324b3f39d504ae82049a609b9ec91c2f1"
+    },
+    {
+      "year_month": "1989-12",
+      "source_file": "1989-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "edf30722c006a5583bf8c033a9001213612b081ff168b0239b4f63275fcefceb"
+    },
+    {
+      "year_month": "1990-01",
+      "source_file": "1990-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "847d2b174320706eb045ff8d07542f89057569b29bbee827eb114104095d5672"
+    },
+    {
+      "year_month": "1990-02",
+      "source_file": "1990-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "46fbb1fdf3ed808512940c1b6e139598913aca2d362d6dc939196b34b652286c"
+    },
+    {
+      "year_month": "1990-03",
+      "source_file": "1990-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "9e0eeb7b363bac1b1a3118f4d539613fe1dd8dcab72a91b9e8b1a510c6f9e991"
+    },
+    {
+      "year_month": "1990-04",
+      "source_file": "1990-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f24e4816b7f23f9ca04eb19aeb7e784ff7b9d064cb1efbf192520fc442f727db"
+    },
+    {
+      "year_month": "1990-05",
+      "source_file": "1990-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "9ed80cccad68a11e5cfd8ee2d06f45a1b3cadf8536d5f5d3591e6144dc0eba6f"
+    },
+    {
+      "year_month": "1990-06",
+      "source_file": "1990-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "71167f0e9577afc50b74cc94e3d1b6c1bc7a1c656e5d875a7271cbdffc932940"
+    },
+    {
+      "year_month": "1990-07",
+      "source_file": "1990-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "0008de495c6e9f1c65c5f132375b38760a32a6a98d19a5b322a511a9c9f5d1fe"
+    },
+    {
+      "year_month": "1990-08",
+      "source_file": "1990-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c26136d9f8a9f674a2a13724c77b4844f98f0b78ae403b692e90115ff7f803a7"
+    },
+    {
+      "year_month": "1990-09",
+      "source_file": "1990-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f811e37efb572e1ce323efbdd2cea356a6f56935a71708d7b44e54c3a74f1493"
+    },
+    {
+      "year_month": "1990-10",
+      "source_file": "1990-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ade8d567a3c001f279cf402fc4a06a33a7878a9f23d65bca5d9d5b33deda9da3"
+    },
+    {
+      "year_month": "1990-11",
+      "source_file": "1990-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f00b021cae3317cf6f22f27cd501537adcb851904f28fedcce68df7ec9968209"
+    },
+    {
+      "year_month": "1990-12",
+      "source_file": "1990-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "50e0f818bffe7488ecb8e0271b02657cf944c8a4a002e675ebdea23ae6b31879"
+    },
+    {
+      "year_month": "1991-01",
+      "source_file": "1991-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f732be21c212eee05e18a1909acc0f82721c493ed46185ac436cd182ab95159c"
+    },
+    {
+      "year_month": "1991-02",
+      "source_file": "1991-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "9cf164e25f58b66d85a6f5f0688ac44cd7f10104206483a4a09eb0fa58a55e88"
+    },
+    {
+      "year_month": "1991-03",
+      "source_file": "1991-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "3230db1cbedb871a1cbb6499bbb88d50151df1086919ee65211f9a238d7eadf6"
+    },
+    {
+      "year_month": "1991-04",
+      "source_file": "1991-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d113f30fa620f59682c0cbfc746dc09506d93cf9b4da503d1bb9dffe6b985009"
+    },
+    {
+      "year_month": "1991-05",
+      "source_file": "1991-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "7501939ec976c6c1253d5d2369f4babe0b683222eb8015dfb582b11fec67c42a"
+    },
+    {
+      "year_month": "1991-06",
+      "source_file": "1991-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "cf182dadfb126092a0829ba2a9856dac609de5aef69163e7b298a89893412bd3"
+    },
+    {
+      "year_month": "1991-07",
+      "source_file": "1991-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5715358085d734fd6d2707850dfec1fb81d4aa05671af2046d950ccf9d9badab"
+    },
+    {
+      "year_month": "1991-08",
+      "source_file": "1991-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "9956013bbb2911734683d9129949e4aa45ca6122ede0a7b6374b556f2a40d2a0"
+    },
+    {
+      "year_month": "1991-09",
+      "source_file": "1991-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "9e3c99707a458991167ea7858709f9c1b5f437f751c204ada70322f4fc457f50"
+    },
+    {
+      "year_month": "1991-10",
+      "source_file": "1991-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e5049468217e23ab5467f09695573c8b419c311a93d663b431d6e39cc4b035d0"
+    },
+    {
+      "year_month": "1991-11",
+      "source_file": "1991-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "62ec0efe0641326bb5d2699ed6f46a0e6e5551540a88d515081f1a5b067329cd"
+    },
+    {
+      "year_month": "1991-12",
+      "source_file": "1991-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "a36adf06c7bd0f1c7608b8c5ab008feadb99fcbb850f50a72f696d291aa76f5b"
+    },
+    {
+      "year_month": "1992-01",
+      "source_file": "1992-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d40c368bfc658c085c0f9261b4518b632f18ab906e0f540a64d304378f36bfae"
+    },
+    {
+      "year_month": "1992-02",
+      "source_file": "1992-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "0b31b12ed06b1ce8d680aa50e01db63d20b680cf6ac1649f04cfc15e757bb65d"
+    },
+    {
+      "year_month": "1992-03",
+      "source_file": "1992-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b6fce2e43f5402f84a1e51b65943000c774d2a792745272ceb250ef65343aadc"
+    },
+    {
+      "year_month": "1992-04",
+      "source_file": "1992-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ccae462e2ce09803972e46e44bd849cbaa3ac8fe7ed990fe1916b0b5208c555f"
+    },
+    {
+      "year_month": "1992-05",
+      "source_file": "1992-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b8a41a228f6a0b4e32b95e37fd863895f62099cd08023c7eb2bb3dc89e26ec2d"
+    },
+    {
+      "year_month": "1992-06",
+      "source_file": "1992-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c4175cecb183cccf0174862610ce7dbe3aa3b188a1289f772ca148be0a227cbe"
+    },
+    {
+      "year_month": "1992-07",
+      "source_file": "1992-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "6b3b47e33f0cdfa62c1a09803a3b92a45ca957475ea01a0e33afec8967c2c5d8"
+    },
+    {
+      "year_month": "1992-08",
+      "source_file": "1992-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ea71500001b2381580535beda4c942d4860ca6a8bc5cca9ff429b9b3b8d9f4cb"
+    },
+    {
+      "year_month": "1992-09",
+      "source_file": "1992-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "7e732b3483163fe2b685db8483b8a6386e410372aaf2a960004e1ae774bce209"
+    },
+    {
+      "year_month": "1992-10",
+      "source_file": "1992-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "9a355487115e3504a1ddbfcac92f2154acde82689d00a02990540dec8bfbd905"
+    },
+    {
+      "year_month": "1992-11",
+      "source_file": "1992-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "907217c8daacadc583bf351b5da745d87692f27416fbaa9a2bdcdddd154c6586"
+    },
+    {
+      "year_month": "1992-12",
+      "source_file": "1992-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ec3f57de4cb2e4de0db1677ad586d367b68d0e7b8d99a110582f605cc0473409"
+    },
+    {
+      "year_month": "1993-01",
+      "source_file": "1993-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "7d282d451e5151688957199d27346a997954a26ca42f3aa45c90692cfe604e4c"
+    },
+    {
+      "year_month": "1993-02",
+      "source_file": "1993-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "fe198f84d9dfb8a0b9946b6c6d7a2ce0f132e8727e4d3bffb1ca96a0f0817c17"
+    },
+    {
+      "year_month": "1993-03",
+      "source_file": "1993-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "58835cf4c55f55d7fb7cbf724af3f8b26a2ee7293e35c74ffb8893ddc159e72d"
+    },
+    {
+      "year_month": "1993-04",
+      "source_file": "1993-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "a7f71c035a1b2c286f30ef1c2fce0be3b0bab42d7129ee1937842fa043f2db21"
+    },
+    {
+      "year_month": "1993-05",
+      "source_file": "1993-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "897f83b56f99211b9e018e533dc34a2d3519eeaaedb2f0021e6834d8d466e88e"
+    },
+    {
+      "year_month": "1993-06",
+      "source_file": "1993-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "25c6855eea4174d064ccfe231c678fbb88846cbb02fc32d236800b3f05c25ee2"
+    },
+    {
+      "year_month": "1993-07",
+      "source_file": "1993-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "99aab67a5001dc7a972e0a24461f46eea01acc1a24f15907cd742044790f65ce"
+    },
+    {
+      "year_month": "1993-08",
+      "source_file": "1993-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e2caa68b88aa1891a18dc19e28c4b1a6a8c38ae8fed4f83af6c21189f9e69758"
+    },
+    {
+      "year_month": "1993-09",
+      "source_file": "1993-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "da0b5e95928750306632159a75fd32d080077080e144860fad66889fcbb67d6c"
+    },
+    {
+      "year_month": "1993-10",
+      "source_file": "1993-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4e52f3ddb2d73c71f3d93c03aacdfd6df96e5b1e480d3b114175a77d74d5b896"
+    },
+    {
+      "year_month": "1993-11",
+      "source_file": "1993-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "40d7f913032bd85ae1e018bd26ca1e215923b35c7a7dccc020ed7d2b50606fe5"
+    },
+    {
+      "year_month": "1993-12",
+      "source_file": "1993-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "94f19f42742982854b071bf34520e91fb5feb0c9f03ceca3cc1c757027d3d083"
+    },
+    {
+      "year_month": "1994-01",
+      "source_file": "1994-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c15414891868cc69eef69c22bfca3044deb09cac15318498816ef75d1fbdbff1"
+    },
+    {
+      "year_month": "1994-02",
+      "source_file": "1994-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d9d082f21690adc860fd188705701548fb12a0a67afedea7225181e1c694399f"
+    },
+    {
+      "year_month": "1994-03",
+      "source_file": "1994-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "195395b5ab640e94758adacd59a9ec9a3bd1fb8c4070df99ddddd26cb7e798e7"
+    },
+    {
+      "year_month": "1994-04",
+      "source_file": "1994-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "069c3a65af6b56bc8aeb8a92bad74fe3bef762090be26c112eba84a59d9e3d4a"
+    },
+    {
+      "year_month": "1994-05",
+      "source_file": "1994-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "0465ab1dd9fa05a848e6e228ff5c6021cf9b7cbbe9c1500acf414733d5f35289"
+    },
+    {
+      "year_month": "1994-06",
+      "source_file": "1994-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4bc55774d5a1eeff2bc128130629fd7c4e297c869eee6feddfb629497008352d"
+    },
+    {
+      "year_month": "1994-07",
+      "source_file": "1994-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "81372cdf7c818d3f281d9e875bfe8ec2432096899cb43a4af31f31e57ffefac7"
+    },
+    {
+      "year_month": "1994-08",
+      "source_file": "1994-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c3458499669ecc686c03f860cc0166cc484030cff348e139faa61007424d8f91"
+    },
+    {
+      "year_month": "1994-09",
+      "source_file": "1994-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "cfc53f4bcbbde6a937a6f06daaabc1aab41f0ff5dac03850b3fdda5b154d2429"
+    },
+    {
+      "year_month": "1994-10",
+      "source_file": "1994-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f327c3c7031d068903d92522506be1576747d316297a37b8b58e89658625b022"
+    },
+    {
+      "year_month": "1994-11",
+      "source_file": "1994-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d9a5de789b5dd94cc47450156d80738fcba1ba20c65a865f3d840c7fa71ca53b"
+    },
+    {
+      "year_month": "1994-12",
+      "source_file": "1994-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "bef1bab4b770d8e42fb0285f34aace77ada26eecb7279a7907047f333179c64c"
+    },
+    {
+      "year_month": "1995-01",
+      "source_file": "1995-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "0eb0d417595ec8ba420e43a84bfd33c392a64a7ca588d8dfeb29b3d33bb3088b"
+    },
+    {
+      "year_month": "1995-02",
+      "source_file": "1995-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "6af182eff5fa3b0fb8f5da974e911167dd8c586548e102227d26a63d36d91245"
+    },
+    {
+      "year_month": "1995-03",
+      "source_file": "1995-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "fe27ecb3792974c282627c4478810d2753ef76b629964c58b0cc2f1e6cce217a"
+    },
+    {
+      "year_month": "1995-04",
+      "source_file": "1995-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ca5e0c18a6c6146cb9bfbc3b848c1c2171f1998cf13caa96c179af03f1908330"
+    },
+    {
+      "year_month": "1995-05",
+      "source_file": "1995-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "8adeb1961e0451f0f3ed6c38c6ce399f378483234a0882419af240d3d9dc93ab"
+    },
+    {
+      "year_month": "1995-06",
+      "source_file": "1995-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "61a43471bc4f9a041ec83e548e608730ce556fa5f2026de48003ec7439775f2c"
+    },
+    {
+      "year_month": "1995-07",
+      "source_file": "1995-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "be0f7e63ada507e5eb9beaeed458b5c055457c00291424e435b7159a2f5b1291"
+    },
+    {
+      "year_month": "1995-08",
+      "source_file": "1995-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c5ef84e53d8ef3427c3bbb1bd519e14d291e2b8468f31747ade8a51d0a1c9022"
+    },
+    {
+      "year_month": "1995-09",
+      "source_file": "1995-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "673e8cb8882885fff0538dfaa173de98f01d0b33e636b1be53914c8a1365517b"
+    },
+    {
+      "year_month": "1995-10",
+      "source_file": "1995-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "7909a29abc2796479b5ec6ec1bc38d5067d9e2ed0d3b9392394946f341a04f65"
+    },
+    {
+      "year_month": "1995-11",
+      "source_file": "1995-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "2fde85438c1005c6f368efe02f2379a937bc0ca5e5b2bc5865a640a7d0f3a007"
+    },
+    {
+      "year_month": "1995-12",
+      "source_file": "1995-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "510ab972c55fc76a983d7514b9799ee0a612d24471f7816de3ced820e999c6bc"
+    },
+    {
+      "year_month": "1996-01",
+      "source_file": "1996-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "a8ebe0e65c4b4630a7d5461bc8406476ab35e417dd1b2ea558bc8025dbc30dc4"
+    },
+    {
+      "year_month": "1996-02",
+      "source_file": "1996-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d0007c290d9fd39d4448bbe63d0b7152d261f02529b2d103b52e167df34b976c"
+    },
+    {
+      "year_month": "1996-03",
+      "source_file": "1996-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "92fa05d1c05c35118e61e68ae6f0602e13dd419673b126128026298a3184081a"
+    },
+    {
+      "year_month": "1996-04",
+      "source_file": "1996-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "be63853dddc75be2aaf3502dd9aebaafa1fd63183e9f3ef3e890d79eef9b91c4"
+    },
+    {
+      "year_month": "1996-05",
+      "source_file": "1996-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "38357bd32cad8d92529459d529d00a6e54f5194906266804d8ad35e546347a24"
+    },
+    {
+      "year_month": "1996-06",
+      "source_file": "1996-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "42dd3007fada88d8521f3aff0b69e7e0bdb048c546bf80e8741e3d0936bab890"
+    },
+    {
+      "year_month": "1996-07",
+      "source_file": "1996-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1f49d15e62a4c7f1c273e351273d0a65ac5e220733ab18bab0050fd889d0a204"
+    },
+    {
+      "year_month": "1996-08",
+      "source_file": "1996-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "95dd50835498faa02aad40a963d98163270f583416dd787fc10710dad181a0a4"
+    },
+    {
+      "year_month": "1996-09",
+      "source_file": "1996-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "2adc7b08b96f7a23a0c4415415bf3cbf51cbc80b55108649fef64ea07fd112bb"
+    },
+    {
+      "year_month": "1996-10",
+      "source_file": "1996-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "278967cc54499659bd03464536a47f4314e9bba99bfd2911d385c7201d3d2b8f"
+    },
+    {
+      "year_month": "1996-11",
+      "source_file": "1996-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "0cc40a63f3f7a8f2e9c4b1145ab7aa49837e780603e3b00ea634dbbd876f07c7"
+    },
+    {
+      "year_month": "1996-12",
+      "source_file": "1996-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "38f9c94047aa41c7c1014969495ee5b5a2a96b5a742bb54332f88fb62fb34086"
+    },
+    {
+      "year_month": "1997-01",
+      "source_file": "1997-01-weather entry v2.xls",
+      "provenance": "v2_fallback",
+      "sha256": "42faee76c061c8ed4e7418f98b158a8893404c72af2aa1601b89a8eb6825f2a9"
+    },
+    {
+      "year_month": "1997-02",
+      "source_file": "1997-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "0fe5bf1375efec251833fbf0b838cec3358da4bb4a3ed39a01e8fd343b29c3c9"
+    },
+    {
+      "year_month": "1997-03",
+      "source_file": "1997-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1727e957e4ceec26f47153398ecd2a43e5d644adf8dad383faf6c0d1ed25c5ca"
+    },
+    {
+      "year_month": "1997-04",
+      "source_file": "1997-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "2ab94d56c3550ad9e6e05d55338edfca95a5c0d0bbc03b4304aaf39fb971fd86"
+    },
+    {
+      "year_month": "1997-05",
+      "source_file": "1997-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d742cc5cd1b84f77e263cd5efeb0b876fee846009df09b66c3ae802d0b1c6b76"
+    },
+    {
+      "year_month": "1997-06",
+      "source_file": "1997-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "791ca774806e885d884140dcbbdc03ef2add0df76b33385645a9067c6c8effcd"
+    },
+    {
+      "year_month": "1997-07",
+      "source_file": "1997-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f710cbe63ab774645828c2d93b065496bcbc8817a89b7295dce8ea8d4ec40cec"
+    },
+    {
+      "year_month": "1997-08",
+      "source_file": "1997-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b6ed6313a766c0eaacbea09f0b89f18e8d1e076d561f4d901be57ff811915f08"
+    },
+    {
+      "year_month": "1997-09",
+      "source_file": "1997-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d7dd0c346c01e127457a70832d1bee8ae131bed64e0c8746cab7b1da546670b3"
+    },
+    {
+      "year_month": "1997-10",
+      "source_file": "1997-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "79ad70482fa3cc7a38cd30743c1e33e6545a24e07db50d11131797618a1a8a71"
+    },
+    {
+      "year_month": "1997-11",
+      "source_file": "1997-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d93457eb49232a2b3e1ba57e340deded30b79fd4d576ce75774d3e71df33efb5"
+    },
+    {
+      "year_month": "1997-12",
+      "source_file": "1997-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "6b7544ce4d55b627a7da2dbfdc466cc229802e41e73cfeeb6328f16a2655c1e2"
+    },
+    {
+      "year_month": "1998-01",
+      "source_file": "1998-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "af757ffd8cb81aed5c5d998d58b7329a98196f8a9491cd891cc5e3430673d06c"
+    },
+    {
+      "year_month": "1998-02",
+      "source_file": "1998-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f97e1da3b850af135aeb5ff713d64581dda8c66f076e2c440ef2e4a76ccc3da7"
+    },
+    {
+      "year_month": "1998-03",
+      "source_file": "1998-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "a309cef77d53fa78b20f9f89a0993a7da7047b29b6a3193bb290bc30ec45f81c"
+    },
+    {
+      "year_month": "1998-04",
+      "source_file": "1998-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e79eedab828b53027a522e10260648eee10cec2ec9d884d801afb856cf4cc05f"
+    },
+    {
+      "year_month": "1998-05",
+      "source_file": "1998-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "cd756297882a3da42e2ecd78636c27273fc7e2877cea7a5f5ff1a04a392d658e"
+    },
+    {
+      "year_month": "1998-06",
+      "source_file": "1998-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f81dfc73fce08f908bc0326bbf78dd4c4dcf2e58275d0f9a98f466d6d381d2ab"
+    },
+    {
+      "year_month": "1998-07",
+      "source_file": "1998-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "2d42855ffcb9f2bf57462b764a5edf28eed041dc6c99a4668869a0519fb39999"
+    },
+    {
+      "year_month": "1998-08",
+      "source_file": "1998-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c65b4cfaf7ebddc314a18ec574b5eaab07dd734a27073ba3a0a82a872db7364d"
+    },
+    {
+      "year_month": "1998-09",
+      "source_file": "1998-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "817da2c16d2fbb81bb6fb6a79bbe637befeddc969b69029c0870f69c926e1c75"
+    },
+    {
+      "year_month": "1998-10",
+      "source_file": "1998-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5c6055be8bbe2cc6b7bf34391401d6eec83641d4aaa7c18cf9ad281de949f43c"
+    },
+    {
+      "year_month": "1998-11",
+      "source_file": "1998-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "2cdd4748c0f625e9bdb920a8f1eb333bc3713b44888788c91ec98b7d04b8d29c"
+    },
+    {
+      "year_month": "1998-12",
+      "source_file": "1998-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c18c3574fa56235584aca5bccfaf8e88a840fcaef906b80c7038fbd27d20729f"
+    },
+    {
+      "year_month": "1999-01",
+      "source_file": "1999-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c70ccb8617f4d528f860f5975234927caac8db6f0d00dabb992b7bf219c6cd16"
+    },
+    {
+      "year_month": "1999-02",
+      "source_file": "1999-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f1b4c6b08f8d059a9ee675b62030bdf8c8e8bbebc48fd295dcefed5e45e0d9eb"
+    },
+    {
+      "year_month": "1999-03",
+      "source_file": "1999-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1cae6333236936ecffd67838893c84aebeade19c9c93e6e88371585f2939b1e4"
+    },
+    {
+      "year_month": "1999-04",
+      "source_file": "1999-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b2a9496034c98b46382ade205b80b1baaf6eafe231a0c87a551086770e27863b"
+    },
+    {
+      "year_month": "1999-05",
+      "source_file": "1999-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "853c19e705c8dcec18028aa7bba4183ac2a054917ab190d2891bf7353c4a8351"
+    },
+    {
+      "year_month": "1999-06",
+      "source_file": "1999-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "6783f3eef4b8a0d8991a9693b2cdab99c79d45b1f281bfc761efa87316452e26"
+    },
+    {
+      "year_month": "1999-07",
+      "source_file": "1999-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "95fc83497e3088d613e9eba0b616c2a08b7b2e473d3213db33186a153707ecf3"
+    },
+    {
+      "year_month": "1999-08",
+      "source_file": "1999-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "fa32bfcd3d85e0e9f71157e1fb6b536b1d079847d0b9901102a104d1f8acae61"
+    },
+    {
+      "year_month": "1999-09",
+      "source_file": "1999-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c9731cb99b1a85a73da23df4f68a7bc10956642325f1770718b75e02d9b8c35d"
+    },
+    {
+      "year_month": "1999-10",
+      "source_file": "1999-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f7c7a896fc340281ff70b6bd84811b02fca1ccd92f745f7f55853d1031eea1c8"
+    },
+    {
+      "year_month": "1999-11",
+      "source_file": "1999-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "006703980a2b6e8cf959fdff883188ea211efce2f102a03f0fdefbc1c07797eb"
+    },
+    {
+      "year_month": "1999-12",
+      "source_file": "1999-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1161440c1b632ac257a77f27c871edbbea9b7dec65e17d3884c80db1bc520d91"
+    },
+    {
+      "year_month": "2000-01",
+      "source_file": "2000-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "cc2e794ccaba53681d517401d86f101dbf14d1d359b0e932c0a8fd11b5e913b6"
+    },
+    {
+      "year_month": "2000-02",
+      "source_file": "2000-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1e7dceae7354060101fde2564d765d06ba63eae920e09dd668e55ca720caacf1"
+    },
+    {
+      "year_month": "2000-03",
+      "source_file": "2000-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f03cac57df91867795d845846f979a8d8f2ae6f63debe6ea13df4cae65b5e9d3"
+    },
+    {
+      "year_month": "2000-04",
+      "source_file": "2000-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "857f50cafeece27e2763bd611804205e5547d1b5815d0e96e8196ae4781233f6"
+    },
+    {
+      "year_month": "2000-05",
+      "source_file": "2000-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1aaade2104e8e88c6c0a84353da4ec6cbcd6fa17879d25977f9ecfe0093583ac"
+    },
+    {
+      "year_month": "2000-06",
+      "source_file": "2000-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b0f19d4d1ec8f19cdc9e3ca74541155b3a4c319b5f72b2d49de72ed171f52900"
+    },
+    {
+      "year_month": "2000-07",
+      "source_file": "2000-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "decbc8c7c21001393c3829dd77fa3244711b6c62fd4ca3e97e11a5d8ca502858"
+    },
+    {
+      "year_month": "2000-08",
+      "source_file": "2000-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c619e9e421a74563b5690ebd988aadb36e2d4a90336971414f2e2126419869dd"
+    },
+    {
+      "year_month": "2000-09",
+      "source_file": "2000-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "800e298dc192d29386f9c02fcb9c8e51d2d25acd837308763a8c14a539bceb78"
+    },
+    {
+      "year_month": "2000-10",
+      "source_file": "2000-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "fcf2d2e8b5896f6883b3eab8ed923f88245847d6f52400984f30ef4712b05d8f"
+    },
+    {
+      "year_month": "2000-11",
+      "source_file": "2000-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1d57cb1792aaa0a6888ee016ee9204508fbf2b77ec1f702c63673efbcb13a950"
+    },
+    {
+      "year_month": "2000-12",
+      "source_file": "2000-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "49565202c7f251c0c1b83517a683f55b2dbeb57080c2d04228aba96dc849b627"
+    },
+    {
+      "year_month": "2001-01",
+      "source_file": "2001-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "575d246bcad18797241ed14e4b0219b2d933d0c56c92806f5995a17ed700c829"
+    },
+    {
+      "year_month": "2001-02",
+      "source_file": "2001-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1edc32bb10142d00ee6df9d969a719fb357cf976f86947c8c5aacaf9d2aaf4f9"
+    },
+    {
+      "year_month": "2001-03",
+      "source_file": "2001-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "60fe50645b110962351b71a2600e58982d873f1ba2bd127440c434989081f591"
+    },
+    {
+      "year_month": "2001-04",
+      "source_file": "2001-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "79453e9e98809cef00ded647152d98775100f8133d918876e44f2f7ca245ce95"
+    },
+    {
+      "year_month": "2001-05",
+      "source_file": "2001-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "08b0acdc7227fe759094e84a1fd66cc4bf83e72b94ba50b09b365d9a8e826cda"
+    },
+    {
+      "year_month": "2001-06",
+      "source_file": "2001-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "54c69e15cd4a5905de96800afa80aaeb7f683552a98b4f2597f34f6705756401"
+    },
+    {
+      "year_month": "2001-07",
+      "source_file": "2001-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e93d823742d7d1f0b4358e948cf4d3adf4c8a5b8e63b211d0ec3d1aa5fb6b2cc"
+    },
+    {
+      "year_month": "2001-08",
+      "source_file": "2001-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d92f6c8e24678f522972d099a271667abdcb6ae454aa02a1d4d77838b11f3a03"
+    },
+    {
+      "year_month": "2001-09",
+      "source_file": "2001-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "631ecc212e4b9afa16f3096914fde1f1f6dda8ddcfc36280d31b7ced1a8a40d7"
+    },
+    {
+      "year_month": "2001-10",
+      "source_file": "2001-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b0a55d8715722cc5e2d4fecc02f31b4b80d85316b1dd55b3b8496500a0ecafc5"
+    },
+    {
+      "year_month": "2001-11",
+      "source_file": "2001-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "523e66dccaecf360fc7997f746044ac867164ec72876ab89c5455c2224c0ab90"
+    },
+    {
+      "year_month": "2001-12",
+      "source_file": "2001-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d9e1f60f94408f47784d79c243fd3aa37378e80a7e82334728fc821b09fcc9d5"
+    },
+    {
+      "year_month": "2002-01",
+      "source_file": "2002-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "6eb492a373d884f7adb04780ce4cbb1470cdb742d0410bb3cb2908c5ef31c854"
+    },
+    {
+      "year_month": "2002-02",
+      "source_file": "2002-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ad3bbbf414972104378b1674e2c85a3db2644482069b04914ea23de9645eeb7c"
+    },
+    {
+      "year_month": "2002-03",
+      "source_file": "2002-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f871eaf3176d48a1e22f25e3106bfabeceebcae704307f163e3104b1c7eae6e4"
+    },
+    {
+      "year_month": "2002-04",
+      "source_file": "2002-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "8af7daf9dd314ccea3723bd9a9f20f8f5015304c58cf4555a09f3d85953e6525"
+    },
+    {
+      "year_month": "2002-05",
+      "source_file": "2002-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1f4acd8fbfa95529b64cbfa246d6a98d0d2dca5ef19885b0dc987d68eea4a3d8"
+    },
+    {
+      "year_month": "2002-06",
+      "source_file": "2002-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "19db01d580718571d3932ad3008262d1c3e6654eb1a38e1868b7e026f7b73156"
+    },
+    {
+      "year_month": "2002-07",
+      "source_file": "2002-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "14296407bc51e7871861caac2e848956bb426411570d7c21d865dc79fbafb950"
+    },
+    {
+      "year_month": "2002-08",
+      "source_file": "2002-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "3f5e31dec83da46f36aee06e76b5a4de0a29a1fdacd40ad6321afdb7152b13a7"
+    },
+    {
+      "year_month": "2002-09",
+      "source_file": "2002-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "30cce91014f8669cbdc53c258e3e6d0d1814f7d3db6d64b9040eaf50884f110e"
+    },
+    {
+      "year_month": "2002-10",
+      "source_file": "2002-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5c9b997584df9936c6b3c1f262e94eff5363dd785c43f229bbe6650d2abfa9d2"
+    },
+    {
+      "year_month": "2002-11",
+      "source_file": "2002-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "339680e605fb37d3674c4dd10d803cbd4feae052f7f0ef1d8f4280f0386af239"
+    },
+    {
+      "year_month": "2002-12",
+      "source_file": "2002-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "aa114d818fcecd525eaba5b23d4c531411291102556c1fbb9775a1b3649ddb9c"
+    },
+    {
+      "year_month": "2003-01",
+      "source_file": "2003-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "0f0c9b94df26a95356984e5400be4e8f9673c4beb92b9664540a61b038fcfa48"
+    },
+    {
+      "year_month": "2003-02",
+      "source_file": "2003-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "2b79d12f548a20ad4a05a283538a2c8d0d556fb4bbdec12af7cdf2d5e2472218"
+    },
+    {
+      "year_month": "2003-03",
+      "source_file": "2003-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f9bce7afa4057d97c38bf607f7629aa297fe322183461e56dc074c377bfa6384"
+    },
+    {
+      "year_month": "2003-04",
+      "source_file": "2003-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "3b70797bc9915a28e6798cd267db700fc33b1b865b118691ee58cf2f3b3f05ca"
+    },
+    {
+      "year_month": "2003-05",
+      "source_file": "2003-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f3c4f6c47b2739219c219d7c78adc2b59e21d02ccb6ee346c6a4f9bd4c5f00d2"
+    },
+    {
+      "year_month": "2003-06",
+      "source_file": "2003-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "dabe1e294a7ad0a579905852a26072767eba5706eb860986d791577e8fd03b88"
+    },
+    {
+      "year_month": "2003-07",
+      "source_file": "2003-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "03c7a666724f5d0bc9351436875bd600b8e399731c14a38b47d27b87aed331ee"
+    },
+    {
+      "year_month": "2003-08",
+      "source_file": "2003-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "083220c0a381d0bb03a1d143315155b33e40b23b950c21bbe5b8c3825bebb915"
+    },
+    {
+      "year_month": "2003-09",
+      "source_file": "2003-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "9ebfddd6fb8e9c789eed9a9c4f2240f99fe7cfa01334dff4ffce695c97c11080"
+    },
+    {
+      "year_month": "2003-10",
+      "source_file": "2003-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "2c58c035938de66b5aedff7c30a24bf1e6ea0ba9e78eba1f8d4f493bd7298072"
+    },
+    {
+      "year_month": "2003-11",
+      "source_file": "2003-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4565e093345ab534739dd9b7ddc8ab9fb995bd4bc5472cd1254045bf92df7446"
+    },
+    {
+      "year_month": "2003-12",
+      "source_file": "2003-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "aec245b13b7a3329ff7ff0987e14dd15278fdaa1e9b7615fc5002944e2b492db"
+    },
+    {
+      "year_month": "2004-01",
+      "source_file": "2004-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ec164bacb5eba07c29abb8233027c8a06a93e19719cbc447be847030680d1d70"
+    },
+    {
+      "year_month": "2004-02",
+      "source_file": "2004-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "94857654f8ba67ffbca19f2b9788214f31ac6df65b74473c32fd7c5adf9401cf"
+    },
+    {
+      "year_month": "2004-03",
+      "source_file": "2004-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4cc2b3b22e1dd1f848c8c57d237f68458baee728f0c83fc00dfc1aa3663a3cb2"
+    },
+    {
+      "year_month": "2004-04",
+      "source_file": "2004-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f39359480ca55372eb1590474f41ceaa021a9a7c153173a2a6073958eda49c63"
+    },
+    {
+      "year_month": "2004-05",
+      "source_file": "2004-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "cde8b962ca20df33b07ee73b632f880bd7c2de861f2a4e023fe4b4a7e2f77fdc"
+    },
+    {
+      "year_month": "2004-06",
+      "source_file": "2004-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "a6a299b1e01960cb3dd0e850eed1bcaff0b2139116fc2d6e06fb07d613940659"
+    },
+    {
+      "year_month": "2004-07",
+      "source_file": "2004-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "7933fd4fe9c98a9051dc6ac3cf117fb6eef21b24100f70b29c23c52dc93dbdc0"
+    },
+    {
+      "year_month": "2004-08",
+      "source_file": "2004-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "bffa9796394bb2b03617166ab781028ff82767495a1a129030656f759bb041fc"
+    },
+    {
+      "year_month": "2004-09",
+      "source_file": "2004-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ba089bc626d17248b4d9f4508126bb9759b572b96185f0681a649dd9b8ebb9fd"
+    },
+    {
+      "year_month": "2004-10",
+      "source_file": "2004-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1eb47cf6396f19c8e000533ad9717e47bdc16340cef9e98f7bb13ead2c5fafcb"
+    },
+    {
+      "year_month": "2004-11",
+      "source_file": "2004-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "150204bae8891734a69140de6b3b74e1f13f5ae8d056985c5ee6ec529551aab6"
+    },
+    {
+      "year_month": "2004-12",
+      "source_file": "2004-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ece815b07d89e2036684dd573ca7224a07289c847ab0c34e1f73255221f109ab"
+    },
+    {
+      "year_month": "2005-01",
+      "source_file": "2005-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "66d0fef46c43e4d409a0a63bd02de3a2199233764aee0fc95277d051e8987804"
+    },
+    {
+      "year_month": "2005-02",
+      "source_file": "2005-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "a7f0e1b47549ef47df8323404f729d0c7074bd994479444abfaf456891b645dd"
+    },
+    {
+      "year_month": "2005-03",
+      "source_file": "2005-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "475496b213087f733394fc3f87cdc397d8f25e2d88f48242207cc04ee7edbc7d"
+    },
+    {
+      "year_month": "2005-04",
+      "source_file": "2005-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f4a918c0a9b0b11279100727fae3b92bd8f29e26ab80bc4fbffaa62a1ac4effa"
+    },
+    {
+      "year_month": "2005-05",
+      "source_file": "2005-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ff29d7825ed247d5029e98d38a71af4de1edb0c81ad58db011b128b89ad8adb7"
+    },
+    {
+      "year_month": "2005-06",
+      "source_file": "2005-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "a0148f47131d9d07b6a23c969605c764b777c282a6cca63db6c9c00d4bc80fcc"
+    },
+    {
+      "year_month": "2005-07",
+      "source_file": "2005-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "cfdb840f9ab480f5ead9ffaa575ec749af142818720fb177069d1f4a1d2215e2"
+    },
+    {
+      "year_month": "2005-08",
+      "source_file": "2005-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e32d4848e829d74c4e1b9d03dcd660cfaccf32a9fa7fef251d7fb1fea770444d"
+    },
+    {
+      "year_month": "2005-09",
+      "source_file": "2005-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d0e2ba09d55c12898b22bd2132fe9843ecea4c67a90b0fb969fb3046b3c6b0a1"
+    },
+    {
+      "year_month": "2005-10",
+      "source_file": "2005-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "93c58fe735e774abe053ba4797514ee3b35b6be753b67b9284307886144d78d1"
+    },
+    {
+      "year_month": "2005-11",
+      "source_file": "2005-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "3eec55a5416e04eb4d5ab9abb6cc41154f4639fc54b4f1bac76629e2ff11f7cd"
+    },
+    {
+      "year_month": "2005-12",
+      "source_file": "2005-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1b24cd8d6fc6db64a4a27511087c346a880db67785cf563e7ee5225eeee521ec"
+    },
+    {
+      "year_month": "2006-01",
+      "source_file": "2006-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e5b1385c27a24e0c2cfacf193fe1515b41374a7d93a2a28422c17b16fc9b5971"
+    },
+    {
+      "year_month": "2006-02",
+      "source_file": "2006-02-weather entry v2.xls",
+      "provenance": "v2_fallback",
+      "sha256": "e0ce3dff516f1afaff029813dc6dea1422cf778e99c7c564fb9ec7195876ea53"
+    },
+    {
+      "year_month": "2006-03",
+      "source_file": "2006-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "98f640990c4e9d9bf32eac06157f9cf3adf4017700246081395e640f25783d81"
+    },
+    {
+      "year_month": "2006-04",
+      "source_file": "2006-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "33dfa5b8f6474eecb4ee65a1c72cd18e3f9734c6d9ba06ce1ccdf2f46c4176e5"
+    },
+    {
+      "year_month": "2006-05",
+      "source_file": "2006-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ca5070439056f1e2498fb0c4f70b6f501a9350f0240140ee4c78a354c76694cd"
+    },
+    {
+      "year_month": "2006-06",
+      "source_file": "2006-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4ecdf54fb72d32bc5f65808a85237ac42aea9ed3bb579fb7639976dd4fb7f53f"
+    },
+    {
+      "year_month": "2006-07",
+      "source_file": "2006-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1436688ee9b3498f50bb1f5fbe0f2c3d4646bd782964eecc9c626acf4fbc3e47"
+    },
+    {
+      "year_month": "2006-08",
+      "source_file": "2006-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "0c93f0e8c6cad347592223d06fe32720ca84f0408bbfa6e2b74943b60fbd375a"
+    },
+    {
+      "year_month": "2006-09",
+      "source_file": "2006-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c91826e0edb4dbad7d4ba2a0e463ad23cf5f402a85c71c04fb3c80cfd4d024f1"
+    },
+    {
+      "year_month": "2006-10",
+      "source_file": "2006-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "491a701ed6a7a327c363361ac28020adb6455deb988740c6e1053a910863092e"
+    },
+    {
+      "year_month": "2006-11",
+      "source_file": "2006-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "232d6dbff00a98eada8938641ea780d22846f8f1be551973faecb23bb5017a56"
+    },
+    {
+      "year_month": "2006-12",
+      "source_file": "2006-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5efd167f8d4afd080d9f46cbbcbfbea22d1db5945c7311781dc8fb2669b1fcc5"
+    },
+    {
+      "year_month": "2007-01",
+      "source_file": "2007-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "2c7574667748d023b72ea100e24bc1ca415b1309afbc6a550e9756f887b7193c"
+    },
+    {
+      "year_month": "2007-02",
+      "source_file": "2007-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "a6894b0d7c0688fc47dc19ee29a685efac7e9c9c612282698e3a68959823ded3"
+    },
+    {
+      "year_month": "2007-03",
+      "source_file": "2007-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "88653e7540c6b57dcef48647cc50c019375d33909bd5c91b2bbf3a5f057e55fc"
+    },
+    {
+      "year_month": "2007-04",
+      "source_file": "2007-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "56a5da2b3da37d7e999f15e6b088203fd8801ff6a89d19d6a5b996d3fb4cdcf0"
+    },
+    {
+      "year_month": "2007-05",
+      "source_file": "2007-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c4aa38dfaa0e6d64895bc043f5cad1316708e7957332bf0d7c93d620eb4695d3"
+    },
+    {
+      "year_month": "2007-06",
+      "source_file": "2007-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "cc1155918cf2b4cc3d7ee521e6869d0de8c9e080306ece2cc85e66114914b0ea"
+    },
+    {
+      "year_month": "2007-07",
+      "source_file": "2007-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "6a157c18f4d0be87aa747290ba3c99df340db3581fcafba559b5a6e82991d916"
+    },
+    {
+      "year_month": "2007-08",
+      "source_file": "2007-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "004f62412a591a42a4f358b3dcf41a8eceb6d3c7cc48a87fd66edbd72476710c"
+    },
+    {
+      "year_month": "2007-09",
+      "source_file": "2007-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5439cc195288217aac57ddeb9abad891196cf9855ed71f6cfc6645ae1b209e61"
+    },
+    {
+      "year_month": "2007-10",
+      "source_file": "2007-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "515648dbc162abc973f68be6eaea224dedb6fd17c31c88f3d98c7a85a92f9c9a"
+    },
+    {
+      "year_month": "2007-11",
+      "source_file": "2007-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "0e07322ff8df7452bdd2e5e1ee5f8ad413987e70c6e8c94c96c17ae73ee3f3d5"
+    },
+    {
+      "year_month": "2007-12",
+      "source_file": "2007-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e16b8454dc70e4e77eff1fbde0d77713e157eb039817bdd3923502f7870193d9"
+    },
+    {
+      "year_month": "2008-01",
+      "source_file": "2008-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b6b2bae5efa6d9881a4bfe6e519e428052a0f6e1cb72f02177bae5c62a76a708"
+    },
+    {
+      "year_month": "2008-02",
+      "source_file": "2008-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "a93324f96245626b125473dbd64bc0cbb0448fe9f951c7d37497705545238c61"
+    },
+    {
+      "year_month": "2008-03",
+      "source_file": "2008-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "8f98aa870fcc0d5e081989559d5ea642f8a23b1219be9d08ca883787aee7dfca"
+    },
+    {
+      "year_month": "2008-04",
+      "source_file": "2008-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "05a698d13cf41952a618560ea1aded1ee70eeb7d38c76ecd4c20dd1b7984c284"
+    },
+    {
+      "year_month": "2008-05",
+      "source_file": "2008-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4519f9eaf0baf5dc7363873970bb522f55a31a175754015856943d49df62bfce"
+    },
+    {
+      "year_month": "2008-06",
+      "source_file": "2008-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "07d691379b0e95e1c6b633333294b6018da87258a2ffcffee6c0864de8bfe106"
+    },
+    {
+      "year_month": "2008-07",
+      "source_file": "2008-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "8e1ad4f5733bb94f8e0a0d99c7461fe61122ffd7a64750f7eef5e4f4346283b3"
+    },
+    {
+      "year_month": "2008-08",
+      "source_file": "2008-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e53e65d01bf2c4124cf6377205edd52446ba53a4d56eb254021e7b55496783a6"
+    },
+    {
+      "year_month": "2008-09",
+      "source_file": "2008-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e664dc8ff2ec9a49563f3288c0259aa31442b37c5803291064027f7647f26b13"
+    },
+    {
+      "year_month": "2008-10",
+      "source_file": "2008-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "875c646b9fa76d1529663141d840932f511c8da1b8c9117de088a0f920e44309"
+    },
+    {
+      "year_month": "2008-11",
+      "source_file": "2008-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "605a8674efb7cb67560a036d3e9887ae53f3ae13fed05deadebdf84c11c19e4f"
+    },
+    {
+      "year_month": "2008-12",
+      "source_file": "2008-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "0ef8ed487fe7a043522497e8dee0e0b485bb75499d7e71c6e442f5e5cdf118a4"
+    },
+    {
+      "year_month": "2009-01",
+      "source_file": "2009-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4765a84aa7ca062ac3fd5dbe65405a089fc09808868098f22507f9d54e94ceac"
+    },
+    {
+      "year_month": "2009-02",
+      "source_file": "2009-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ed3d650cfa1d83fdcbed00bd2890ffa7f5e46deae815cb9b688ce1ba03b53a22"
+    },
+    {
+      "year_month": "2009-03",
+      "source_file": "2009-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "70002664e255f5fa3779a6107498e5ca268e795df6b716496259dda91c730955"
+    },
+    {
+      "year_month": "2009-04",
+      "source_file": "2009-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b47cd7012c6cb8894fcc012f2c1247483656b09f51258c273a10e795ff21fbac"
+    },
+    {
+      "year_month": "2009-05",
+      "source_file": "2009-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c4d0a5aa6dec2d2fb90edcdbe8f39f3a6ad1e3bdaf4bc56392fd9c1941553df3"
+    },
+    {
+      "year_month": "2009-06",
+      "source_file": "2009-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b3d867495af92f9e0d889739260c7b12d044fc1633818b44401b78c7c12e76c5"
+    },
+    {
+      "year_month": "2009-07",
+      "source_file": "2009-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e4804dc8f2919aece3e71acfa30621feec2badcf976f578124d5753e5ce4bedf"
+    },
+    {
+      "year_month": "2009-08",
+      "source_file": "2009-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1adadbab6989bce5baea102d937b9513c4fb63f02326b6bdce3ad484f2c629c8"
+    },
+    {
+      "year_month": "2009-09",
+      "source_file": "2009-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "17b844c96312c5b9309865bdb964dcda2732d4eb0f362f1fece8aca78c936fc6"
+    },
+    {
+      "year_month": "2009-10",
+      "source_file": "2009-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5e168ed51ac4137952ede58b49f1b1ea0b98b4f5e111e4a9e9f8e0975fa7915e"
+    },
+    {
+      "year_month": "2009-11",
+      "source_file": "2009-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b8789ba44a511ba25c7ce10981e1bfaad084297a2499f00a5935987fc799acdb"
+    },
+    {
+      "year_month": "2009-12",
+      "source_file": "2009-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "58dfd2cae16a3ef376e781951f55e3a3d4a51a907508816b1511c87933cea9fe"
+    },
+    {
+      "year_month": "2010-01",
+      "source_file": "2010-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "365f957fbbd0e93c22f5d08787f969450abebb9094521294d7e5596ea82aa785"
+    },
+    {
+      "year_month": "2010-02",
+      "source_file": "2010-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "487d36bd438693ea1b25011d2ac15ea42b5de84efde608957ddaf1a4245fa8fc"
+    },
+    {
+      "year_month": "2010-03",
+      "source_file": "2010-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "9f0bcf490c5bc6df2f583297e17f34b82f7964bc612b4c9f0db8b929c93f9550"
+    },
+    {
+      "year_month": "2010-04",
+      "source_file": "2010-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "898da6e2f1eda9dbe5076957b27df46d820dd39e0b307b09d4ac4ab2985e60a8"
+    },
+    {
+      "year_month": "2010-05",
+      "source_file": "2010-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "aa25e30fad1f2da821e5d938944d84add64557340f11fc558fd7dd2e07ad2dc5"
+    },
+    {
+      "year_month": "2010-06",
+      "source_file": "2010-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c5b2ded9175965c3a91fd767825370dd9c87a1bd48b0fbb4e095eceb762ce32b"
+    },
+    {
+      "year_month": "2010-07",
+      "source_file": "2010-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "cb13573a0a22006cf102e66e6f371b087b3b33453a171338a57876e3f493538d"
+    },
+    {
+      "year_month": "2010-08",
+      "source_file": "2010-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f1d2c7e0210d295cc42e83146c8b8ce8dccd474e2e9f5239d3bba9fd79929629"
+    },
+    {
+      "year_month": "2010-09",
+      "source_file": "2010-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "38ca063a861066fdd710c646b0311b51f2e0275b9c62a3324b406ca6329b7d64"
+    },
+    {
+      "year_month": "2010-10",
+      "source_file": "2010-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f7c2ab5210c4ce722d6b7b17b440e45db2ed884ca26c8efd4ac893a73b4f9ea1"
+    },
+    {
+      "year_month": "2010-11",
+      "source_file": "2010-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "867478e1d58d405ad898eef314b5495f74b7cbc723c5372b3b2abb988ccfe0fe"
+    },
+    {
+      "year_month": "2010-12",
+      "source_file": "2010-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b0e6d152a3128e95616e3b85ac074ae23884f4e9cb01d79bf3701c8cb8059823"
+    },
+    {
+      "year_month": "2011-01",
+      "source_file": "2011-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b99b64cb56df675ec11ece092846f6b7610f2e524fe8e4ee370d73bdac845205"
+    },
+    {
+      "year_month": "2011-02",
+      "source_file": "2011-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "9438992a665769a7681088cd2ed4131638ccfafc8eceb14b601b6f67e85752af"
+    },
+    {
+      "year_month": "2011-03",
+      "source_file": "2011-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ba182fefc99acaa0da4b99ff4ed009cf850ae10dc196584d3f3acbb7a26a79ec"
+    },
+    {
+      "year_month": "2011-04",
+      "source_file": "2011-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "66e00feb5f8dd771d48988740c94c888cd10bf9c9f442978d26adb525c81c217"
+    },
+    {
+      "year_month": "2011-05",
+      "source_file": "2011-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4d5185c3934101e1e9a3def1c4e5425a7a1da625ecb235306ba638613ae3648a"
+    },
+    {
+      "year_month": "2011-06",
+      "source_file": "2011-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "291a054a457b127d5758eb58c450cab90fb8dcf2d33d8b64aecc8b4d5289dea2"
+    },
+    {
+      "year_month": "2011-07",
+      "source_file": "2011-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ab3da4ab0cfec0bff47609130da441d72fb5934a43b97338a711475d2afec0c4"
+    },
+    {
+      "year_month": "2011-08",
+      "source_file": "2011-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5852b476761df991a918420d74a55fe838982a16a1c94a2ece25d2b22f4cc677"
+    },
+    {
+      "year_month": "2011-09",
+      "source_file": "2011-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5a94498ae11a53b2be4a08a28f6382986083d159b8fe92bb18c81eec2d7f82e8"
+    },
+    {
+      "year_month": "2011-10",
+      "source_file": "2011-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "a84877c0730676fb1bf1db3166228487724340051eddcb6bd8f038cd5ebd5721"
+    },
+    {
+      "year_month": "2011-11",
+      "source_file": "2011-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "82b852924565f4b0c9eded1f4196dfb4ad588ac9e3e3e55bd724d5a67420da20"
+    },
+    {
+      "year_month": "2011-12",
+      "source_file": "2011-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5d8f70a64695be496404c439304b190c292e65fe208b9ccab0925311dd15e42b"
+    },
+    {
+      "year_month": "2012-01",
+      "source_file": "2012-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "3e4265e05d11ab9569c713cf661c44b422c5acb2f4f454890a9c606c54df61cc"
+    },
+    {
+      "year_month": "2012-02",
+      "source_file": "2012-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "456c3a6c49d1042ad0dc470abac9610f58d763a3f2e2a5d4368c3979fdd7f7ef"
+    },
+    {
+      "year_month": "2012-03",
+      "source_file": "2012-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "bf9d85706c571eeb12f52a84d29f6a21f04fc782f520998987c0435039bd83e2"
+    },
+    {
+      "year_month": "2012-04",
+      "source_file": "2012-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "0abf8a36e2c11750a710e1965f400ce40c830b01b4fc7ddfaa3ac133fdb2d85c"
+    },
+    {
+      "year_month": "2012-05",
+      "source_file": "2012-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "505b12a02db4ccd35441cfa15aed4e4229ade6a7792fa386d4b456092e5aa36b"
+    },
+    {
+      "year_month": "2012-06",
+      "source_file": "2012-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "78973d8d2f86459c42a917fef48e3575f69e64f7e42f8a3f02d1d69d1c1eb151"
+    },
+    {
+      "year_month": "2012-07",
+      "source_file": "2012-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "7fe6fe7f9c44622d0f001111b928b88e6289d40eb7b3441b613313a5b95beed3"
+    },
+    {
+      "year_month": "2012-08",
+      "source_file": "2012-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "8db56fa9f36dcd71f39bb0839853ba0830f080e41404fdb321a9d2778a317857"
+    },
+    {
+      "year_month": "2012-09",
+      "source_file": "2012-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "85c67ccef63e21740aaa298a71dfc85a4b84f2d53e624d461f6682fdd52d7b42"
+    },
+    {
+      "year_month": "2012-10",
+      "source_file": "2012-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "eca3f4742ea599e5c57a74f00c94c2f6b601aaa38856e6c0ec9e4fa96cc2913e"
+    },
+    {
+      "year_month": "2012-11",
+      "source_file": "2012-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "076a9092db14974bfa4d9fca085c3173f03433353f961d6d7fe168cf96477897"
+    },
+    {
+      "year_month": "2012-12",
+      "source_file": "2012-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5bc43afdae44fc4a3312bfed07485d7d9150879e42180777ee36aa8fe132c94a"
+    },
+    {
+      "year_month": "2013-01",
+      "source_file": "2013-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b5b8383edb80e3851fcf868a8828cbf7711b131b9e2215342828eab91bcf538c"
+    },
+    {
+      "year_month": "2013-02",
+      "source_file": "2013-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "8d98560a58406b95c57f35de3a0f8b904f22440070d14366db438e63a3ee2812"
+    },
+    {
+      "year_month": "2013-03",
+      "source_file": "2013-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "831d9e0e02ad0f1e1e1967371133d3486ec3822f23a5661724858b4d20773a36"
+    },
+    {
+      "year_month": "2013-04",
+      "source_file": "2013-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ab1d4c2969cdca933e74e55ced2547de4ea70211b4ef7fb15d8a0cb74a91d496"
+    },
+    {
+      "year_month": "2013-05",
+      "source_file": "2013-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "356168af93303b83aa8dad128a98120ce8b8bd6829657adeae42a6f86e602fb3"
+    },
+    {
+      "year_month": "2013-06",
+      "source_file": "2013-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e34ec10b177985e5a4c6aa084d5e3f53521af673973a73aff5b039e443104448"
+    },
+    {
+      "year_month": "2013-07",
+      "source_file": "2013-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5df4c608ea4dec4baec4034a207c264279dea4df9dc3b67b866b43ea0cd483fa"
+    },
+    {
+      "year_month": "2013-08",
+      "source_file": "2013-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ef8f5f1d0890d58ebe141c3d22ad67ae37f3377c0b2b734b3ca8311fbf82ad9a"
+    },
+    {
+      "year_month": "2013-09",
+      "source_file": "2013-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "53bf32308adef640ee880243cf211483e81e6e925af23722a7169070e8690cd8"
+    },
+    {
+      "year_month": "2013-10",
+      "source_file": "2013-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4004aba93061290c19e0ab8a3b78a35b9cdb697ae218069525197c4016d476b7"
+    },
+    {
+      "year_month": "2013-11",
+      "source_file": "2013-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f540c16a2e032364bd6d139e27d4119f59c918c62acae1b4f72bd690e66693e9"
+    },
+    {
+      "year_month": "2013-12",
+      "source_file": "2013-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "25db7a5d0c0dcd3fb9366ede37fc3d1a8282dd391c943b82ecae20ee744541ee"
+    },
+    {
+      "year_month": "2014-01",
+      "source_file": "2014-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "100cddf1621af46e8340f8db30b90c98a287b35e0bce5a9cc19ee15c7ff48ee0"
+    },
+    {
+      "year_month": "2014-02",
+      "source_file": "2014-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "6c0c5a8c8a9c961f09635d3425d0473c315aded813735bf28222c173422cafdd"
+    },
+    {
+      "year_month": "2014-03",
+      "source_file": "2014-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e65d12101e00c80888aa33bdd8fa4863f9757b6cc1ea240e0fd24a3d1a23eb03"
+    },
+    {
+      "year_month": "2014-04",
+      "source_file": "2014-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "97e76589a0b5a601af93c8782712f2ac1a6b5cbacb516abd4b6f7778dae82ef9"
+    },
+    {
+      "year_month": "2014-05",
+      "source_file": "2014-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "47f0d58884fbc604db10974496c083ada705e3ebc5779be32b23cb2de88fbc6b"
+    },
+    {
+      "year_month": "2014-06",
+      "source_file": "2014-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "215da745278a8770cc31ce7c78dbdb68fe3e111c07c933ccce94160a52acdfc7"
+    },
+    {
+      "year_month": "2014-07",
+      "source_file": "2014-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "a406be2314eff0317a214472aecd5295658659b9ea2bfcd2322b41e6c485da43"
+    },
+    {
+      "year_month": "2014-08",
+      "source_file": "2014-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e5cdccff8088f99755dc4e9c14d1e7e6167bcd503aad68f1fcbc3b2b1f614f70"
+    },
+    {
+      "year_month": "2014-09",
+      "source_file": "2014-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f7b91fcac53eb6d34ba6f3e7084461bbbb4182fee72536808cd594cbd8d3fc9b"
+    },
+    {
+      "year_month": "2014-10",
+      "source_file": "2014-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "2c642094a99799eb5de168fdf412933b6d24940a4a78dcf455e98fa68a39b1c1"
+    },
+    {
+      "year_month": "2014-11",
+      "source_file": "2014-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4decf7a2295aa4f19536c8aaf3e3b19b67377a402a56932554b82b8c54439572"
+    },
+    {
+      "year_month": "2014-12",
+      "source_file": "2014-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5c5a7cb2a3f27eba72c11f922923061d73166d34dd7351a09460459b591c3e57"
+    },
+    {
+      "year_month": "2015-01",
+      "source_file": "2015-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "634e0db43413834d28f191ccab49e131e9150c04764b803bb8828ee8f91a15cc"
+    },
+    {
+      "year_month": "2015-02",
+      "source_file": "2015-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "7ed4a5bff606b5a3867003d5ee413caf93a54db18f42f2af42403918008d78e8"
+    },
+    {
+      "year_month": "2015-03",
+      "source_file": "2015-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "639c90caf4acf2302130450e3676a14c0a096d2f7171be0890880e0f700b251e"
+    },
+    {
+      "year_month": "2015-04",
+      "source_file": "2015-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "58cdb18c07f36cb3be386f0b22ed63b7808900fc575565d761d45eb0a323e28b"
+    },
+    {
+      "year_month": "2015-05",
+      "source_file": "2015-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4d6b4cb99fedb5061ead0d4fba21d897ded7e4baf58b6d52dca37866994cfdb6"
+    },
+    {
+      "year_month": "2015-06",
+      "source_file": "2015-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "3d76b1d88142ca1e953fc08497b5f63cda49cb43c2935363a37ec6e125d96ea7"
+    },
+    {
+      "year_month": "2015-07",
+      "source_file": "2015-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "3bb0f3fb5bdda5d225763628ca4c47a3f50791965858b872e0808bc5bda490a0"
+    },
+    {
+      "year_month": "2015-08",
+      "source_file": "2015-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "355ca21d13bbd48a2137f42d59b0af99a8124f3a3086c3c955874d3a4ae9e62a"
+    },
+    {
+      "year_month": "2015-09",
+      "source_file": "2015-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "9bcd071e7c2c344e5dc0a9ce68aea89b868d7d1d3256f5b64d5deaa1ca0c1998"
+    },
+    {
+      "year_month": "2015-10",
+      "source_file": "2015-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "0ea599e6af5c32fb58968325a83863966526447de118cd3d784334aa2ecf5a3c"
+    },
+    {
+      "year_month": "2015-11",
+      "source_file": "2015-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "bcd85c6f717e600476f62983f2d6fbddc5348df1231acb4692fe70545ac7cad9"
+    },
+    {
+      "year_month": "2015-12",
+      "source_file": "2015-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "6c98fe7018fcb676ecddbdc9e759977fd6ff54abda9423987b8c88755cfe29ba"
+    },
+    {
+      "year_month": "2016-01",
+      "source_file": "2016-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "366ba459a98c9d86d654bebd4ffebbb6f2e75c13aaba4fd87be36162ca421154"
+    },
+    {
+      "year_month": "2016-02",
+      "source_file": "2016-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1b4073d9928f709b021436c9803fd60fab7aa039f04c120827bbde1029439e5d"
+    },
+    {
+      "year_month": "2016-03",
+      "source_file": "2016-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "61116c409c9668aa2fa9ffc3362f26ad2c319b7780b26c6ea25efec49527a092"
+    },
+    {
+      "year_month": "2016-04",
+      "source_file": "2016-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "204b9f8197e770d859da1e8edef0d2f5703c63efc0afd8db285dec146b216e2f"
+    },
+    {
+      "year_month": "2016-05",
+      "source_file": "2016-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "089387e488ae232446148d108a9603d6813f38dd7edf221219b34225306f2f81"
+    },
+    {
+      "year_month": "2016-06",
+      "source_file": "2016-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "3128d1d2d4740df1511cbedd30f66730fd67e827813a3d8b646f1a7ac6e61a87"
+    },
+    {
+      "year_month": "2016-07",
+      "source_file": "2016-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "8097057cad7790b2187f7777db70b08d178df02f6576372456344671a57b3a56"
+    },
+    {
+      "year_month": "2016-08",
+      "source_file": "2016-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "62ab038f98637a7b894bcc41e0a72b259a0f368727fe696a5b6fc4f81779ae41"
+    },
+    {
+      "year_month": "2016-09",
+      "source_file": "2016-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c827825ac8c4888168c55af55c2db918e773e872c11033fd9f922a82a23671bf"
+    },
+    {
+      "year_month": "2016-10",
+      "source_file": "2016-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "1d98629b8e4bfd58a759e3119e7dbe347aee7d020823f9b3dcfdd16ec71b1da3"
+    },
+    {
+      "year_month": "2016-11",
+      "source_file": "2016-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "96aaf3f516e73819895c65cc83efce1114ec6ef1cc8fbbeec085d95f324dbc32"
+    },
+    {
+      "year_month": "2016-12",
+      "source_file": "2016-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "3f3ac0a432975246b247929d915de28e817153e10405202a2514932c1d3919ac"
+    },
+    {
+      "year_month": "2017-01",
+      "source_file": "2017-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d63212f319d1da0f77de44c7017c5961268f59d7922cdcf627a3e3d878e305d5"
+    },
+    {
+      "year_month": "2017-02",
+      "source_file": "2017-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "14292c679ce262a379037f0a6588904024881b6bbce6a2d0801414ca3390a7a2"
+    },
+    {
+      "year_month": "2017-03",
+      "source_file": "2017-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5c7b07da0c02306f30c4acc53e29ae952a9352c405e4a6dd1cdd56fc8df22cb2"
+    },
+    {
+      "year_month": "2017-04",
+      "source_file": "2017-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "221a5b26c62500045b6d348220910c2056d2c8d11289fa01b3d30dd53032e8e7"
+    },
+    {
+      "year_month": "2017-05",
+      "source_file": "2017-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e3f4ac8659d7a1a53434005401d00327cc83d28089dac8c91701328a5030552c"
+    },
+    {
+      "year_month": "2017-06",
+      "source_file": "2017-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c5e11e38bd02fc5bb588a612d562057eb551f4aad708eca23e86866d513842bd"
+    },
+    {
+      "year_month": "2017-07",
+      "source_file": "2017-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "9048aa970971af7d8c044c23676b5d1f4875913d1bb9b68a67e24a14fd0078e8"
+    },
+    {
+      "year_month": "2017-08",
+      "source_file": "2017-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "fbdd7352ec0decd70df511007401bc2f9ac44ce429a46656b9b34a7daec34763"
+    },
+    {
+      "year_month": "2017-09",
+      "source_file": "2017-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5a76323b86f43ab802226b8562fae7ebd3b9c24d3561c3726d698a18bbb7d086"
+    },
+    {
+      "year_month": "2017-10",
+      "source_file": "2017-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "0a28078c6fd9376fc81620fe68319a40048b8ccd50dd2f1ae18e385b79c4244f"
+    },
+    {
+      "year_month": "2017-11",
+      "source_file": "2017-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b9a3ebdf1679e6740f5934c05be24dca4f4a231eabe2811e195d15758abebfb6"
+    },
+    {
+      "year_month": "2017-12",
+      "source_file": "2017-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "48e63e3d5189b4b7c5b32ff5f6a2318507b577ec45fd298716a689e9f99ce2c9"
+    },
+    {
+      "year_month": "2018-01",
+      "source_file": "2018-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "8c483b7e2adec941b6d9c4a906494a027123158200e3e4e08d9000dfae2858a4"
+    },
+    {
+      "year_month": "2018-02",
+      "source_file": "2018-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "0e84954a137dc3548f8bb891451e7f149d31ef8537cfc3c0e81431156fd27ff1"
+    },
+    {
+      "year_month": "2018-03",
+      "source_file": "2018-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "478925e0b2f94858b5a4931be332a94a935438d21fb2bd7add4ffbc2e98e9aa5"
+    },
+    {
+      "year_month": "2018-04",
+      "source_file": "2018-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "903fbc182ff281e9c2fafcca58d80765802a97dc88e077a7bbd01c5e4051a117"
+    },
+    {
+      "year_month": "2018-05",
+      "source_file": "2018-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "3dba8ae3a843a7deb834827586a1632574ad76453a6579307d202da25b9c646a"
+    },
+    {
+      "year_month": "2018-06",
+      "source_file": "2018-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "14c34682c10a4c4011053ff79153b699a877739799c07ae8ebde915ce083ebf1"
+    },
+    {
+      "year_month": "2018-07",
+      "source_file": "2018-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "2a327a52a714b62c6665bdfca901273f5746f68068c83108f8fe84bae76ef831"
+    },
+    {
+      "year_month": "2018-08",
+      "source_file": "2018-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5ce4f0934df0ccffcdab57dab908b0cacac11f84c9878cca102b1c6710fa867c"
+    },
+    {
+      "year_month": "2018-09",
+      "source_file": "2018-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4eec8d5e3ec5543a386ce7bcbe037fb8144f0633df6ab1f005fdb334e4049b4f"
+    },
+    {
+      "year_month": "2018-10",
+      "source_file": "2018-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "aa84b2cb01499ae2909b325c1cb60d01fe18e2d48dafb09b06af8dc183e7e32e"
+    },
+    {
+      "year_month": "2018-11",
+      "source_file": "2018-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "7375284934f5ac5b1362db099ee31db52d6b51d662c2be466b0a46ae05b21ad9"
+    },
+    {
+      "year_month": "2018-12",
+      "source_file": "2018-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ea70ebe8cb49a5502451475643bf2665d4addde93254486f7f07bcb939c749b2"
+    },
+    {
+      "year_month": "2019-01",
+      "source_file": "2019-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ac14f1ac7246267a00eb9afb0446cc726764f04978de2571d10808821af1211f"
+    },
+    {
+      "year_month": "2019-02",
+      "source_file": "2019-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "7db0bb88d3f686ce455023e1fa5279d0a05213ff8bdd8d8bd28db53995ed2359"
+    },
+    {
+      "year_month": "2019-03",
+      "source_file": "2019-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b26042d2f225384cd176b5d83b521caf0f96d44aeed5a15be5c38ef689266951"
+    },
+    {
+      "year_month": "2019-04",
+      "source_file": "2019-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "08f99eaf1edee1cdc7b4f03b5757ffac619f0462ead95474ffc6ba3f15ea2a40"
+    },
+    {
+      "year_month": "2019-05",
+      "source_file": "2019-05-weather entry v3.ods",
+      "provenance": "v3_ods_archive",
+      "sha256": "8d3ed0d3fdf92c5348cebdda6ad94a85fb3afd06940654bba5d71399f3cc92be"
+    },
+    {
+      "year_month": "2019-06",
+      "source_file": "2019-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e02989aa26723452fea7d4ee117a60620744ddf058a537f121107a040915a661"
+    },
+    {
+      "year_month": "2019-07",
+      "source_file": "2019-07-weather entry v3.ods",
+      "provenance": "v3_ods_archive",
+      "sha256": "6445e3fe197226ea7b5ec34f02a54494922145c76cb34ddb9afb1b5a85aa526f"
+    },
+    {
+      "year_month": "2019-08",
+      "source_file": "2019-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "9b7f61e94e2c4848eb4f677c4f918277e3043a9884c9f9c374a7a6a3cd57d82e"
+    },
+    {
+      "year_month": "2019-09",
+      "source_file": "2019-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "01a3fc42a4d26fc0692e2da87415d6570ea14373f535dbd33f91c09740c5470a"
+    },
+    {
+      "year_month": "2019-10",
+      "source_file": "2019-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "904acc0523651c9bad9588675e13d9860768c5b2cfd7b8b8f9a2dacd1a5307ae"
+    },
+    {
+      "year_month": "2019-11",
+      "source_file": "2019-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "96b747672aa316d5a8f880bc6b070abfa166b9886fb549a693de8fcad3b3582a"
+    },
+    {
+      "year_month": "2019-12",
+      "source_file": "2019-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d522d31927af1f0f9285eb9072f46d590aa209acbe2bec6737df0c8c4b3ef6f7"
+    },
+    {
+      "year_month": "2020-01",
+      "source_file": "2020-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "39c1b63c23bebf45e040651cdef40201f1c88f8c6d77eda12deba190ad1a926d"
+    },
+    {
+      "year_month": "2020-02",
+      "source_file": "2020-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "3811b4fad1aa7edb74bb328d13b33b5dcba6cb9faa16a235bbb187598f1b3635"
+    },
+    {
+      "year_month": "2020-03",
+      "source_file": "2020-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b6babf431e993a9527e9e90cd470b336cb2866003430c708cb060ac66ae652b5"
+    },
+    {
+      "year_month": "2020-04",
+      "source_file": "2020-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c6fef87c25d5d2a3d7120616e5b4269b9acfe938f1cbc050baacc49676971867"
+    },
+    {
+      "year_month": "2020-05",
+      "source_file": "2020-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "525b1beb1f714ebb717bc0dd8620723b2320deddf0883a76ac166f7192358c49"
+    },
+    {
+      "year_month": "2020-06",
+      "source_file": "2020-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b7c417a090837e6fd2361af36fa77860778a4e1d3fbaa9ae6d5e2f18640e74d4"
+    },
+    {
+      "year_month": "2020-07",
+      "source_file": "2020-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f91cc413811b5b041d44a8c8ce14d7352c274e6f22b23cef3c64e1eb9d4fa11f"
+    },
+    {
+      "year_month": "2020-08",
+      "source_file": "2020-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b914d2c03d39a885a77b571edce7706a16886c1aa57dca8f5d9d52514e9c9b7f"
+    },
+    {
+      "year_month": "2020-09",
+      "source_file": "2020-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "918f953bccf2d27fb09dcb5972ba47514cbde082547ea97001248f62b50b9f9a"
+    },
+    {
+      "year_month": "2020-10",
+      "source_file": "2020-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f88fa64287842bb5a3549af115fb4a8e5da508a9a7bae57d27e5de58215a6a48"
+    },
+    {
+      "year_month": "2020-11",
+      "source_file": "2020-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "abadf791f9e756b41cdc1c4718d07f605272354817fa59aec1d43b4c18e62178"
+    },
+    {
+      "year_month": "2020-12",
+      "source_file": "2020-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "70a1cb4432cdf0e2e5fdfbe7aee381af985b5815ba1e276400c5f9033e667b31"
+    },
+    {
+      "year_month": "2021-01",
+      "source_file": "2021-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "20c87cc4256eef96dc7cfaab665a4a23dfa3386824308937a2cda1478a66497f"
+    },
+    {
+      "year_month": "2021-02",
+      "source_file": "2021-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "7d1217fdb2fd7edbda80f8c6faff5c9216de24b012fc3d50e7535d1bfe3093d7"
+    },
+    {
+      "year_month": "2021-03",
+      "source_file": "2021-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "0cc4e1dbe5aa211a79debfbbc1bb350945c34a679c2f4315ecc93187bdeb92ad"
+    },
+    {
+      "year_month": "2021-04",
+      "source_file": "2021-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "0290d8ff79c1436148bcde446cbba9b8555e97cb09d3bd721ab910d2d8416a7d"
+    },
+    {
+      "year_month": "2021-05",
+      "source_file": "2021-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "bfd7accaef3d042526bcafc8995d77180fb770442cba0fc9ca2f7c1446d58617"
+    },
+    {
+      "year_month": "2021-06",
+      "source_file": "2021-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "cda2946b97faf22adbaa1d3517afe811fb062da9373dfc7e2ce64b59c4741d89"
+    },
+    {
+      "year_month": "2021-07",
+      "source_file": "2021-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f681b69ec64ef7916881c90ca5dbdfd0d78709de184f3e73a348adf99149734e"
+    },
+    {
+      "year_month": "2021-08",
+      "source_file": "2021-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "c317f18c0541f75513084188d802ada25d609a7ae48af6717c2972ff3e1e8186"
+    },
+    {
+      "year_month": "2021-09",
+      "source_file": "2021-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "01e983f33cf6b1435b68f444f1ad6373b3b658ea566c35a6525e85988a6649a7"
+    },
+    {
+      "year_month": "2021-10",
+      "source_file": "2021-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "cda2e68b5fb79d7401202874a57e23e317f54661c8c41856aea1d6f1f4fe1533"
+    },
+    {
+      "year_month": "2021-11",
+      "source_file": "2021-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "9c4bef8a645e53fc9a2632a7db451ab025d9ebc5c28707ba28307bc35b3a4206"
+    },
+    {
+      "year_month": "2021-12",
+      "source_file": "2021-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e7625ca19c4ce1d576f72c6ba31139f9005c7a2c002d029e9f1159975237acc2"
+    },
+    {
+      "year_month": "2022-01",
+      "source_file": "2022-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ed205846d20d9c95497d9308d0f7dc672a3854f6e1a32b0d3324180624f617db"
+    },
+    {
+      "year_month": "2022-02",
+      "source_file": "2022-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "98472d2e98d5ad2dbb55994081ee84b37203ee527689c2812e26972de14063ed"
+    },
+    {
+      "year_month": "2022-03",
+      "source_file": "2022-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ac9f338bd6a548a67d0f3bb9b596980743fd31d6b6ffa04afa212aad2933ab8d"
+    },
+    {
+      "year_month": "2022-04",
+      "source_file": "2022-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "a3ea57e256606ff919172a3f34a73a0b149093f78dc7dd7602f82563f0d5382c"
+    },
+    {
+      "year_month": "2022-05",
+      "source_file": "2022-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4d6581c22bb085640d48545dd5eb5e00857c4f18464e0c8fe040cac98d305c09"
+    },
+    {
+      "year_month": "2022-06",
+      "source_file": "2022-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "7a93f1eb03e86dda77c0e4dd494ef04ef721dfed7effbba4c4dc2b88e07a8820"
+    },
+    {
+      "year_month": "2022-07",
+      "source_file": "2022-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4b54667f4c0b45d972b3ae18e0b13b107caac73d48b1a651e8eb5c8d9f9045de"
+    },
+    {
+      "year_month": "2022-08",
+      "source_file": "2022-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "0ec2ec52af7b697120f497a9452f6a02640e1248e4597017c0c6c024dc849dd1"
+    },
+    {
+      "year_month": "2022-09",
+      "source_file": "2022-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "79666036319bab14bfa22f010fcc80a32ee68aa7b1c18a34e1213b7e28646c9b"
+    },
+    {
+      "year_month": "2022-10",
+      "source_file": "2022-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "9f43d790d04ecc72bd97e834373e4c4fc5988f1296497a225dce81131f43c154"
+    },
+    {
+      "year_month": "2022-11",
+      "source_file": "2022-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "a198f99d56e0c253bae189411876fcd3ef98d40159e9f348ba9d60d3e2b2bd12"
+    },
+    {
+      "year_month": "2022-12",
+      "source_file": "2022-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "8f0a66063d5afd56099ed876eadb3da357222a953a17894c5a05eb07bd57d2ec"
+    },
+    {
+      "year_month": "2023-01",
+      "source_file": "2023-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "15987dbe9b07b187ec24a0d8e39e724801fd3802b77476192a48097f59c83b8f"
+    },
+    {
+      "year_month": "2023-02",
+      "source_file": "2023-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "de6708088613fe56d235fc9b4159b86744cbce762275c7de252c96d44bc3b67d"
+    },
+    {
+      "year_month": "2023-03",
+      "source_file": "2023-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e2045dfef09e3937da80729a0141b1c9dcb95882308e70ff9bc659825708d367"
+    },
+    {
+      "year_month": "2023-04",
+      "source_file": "2023-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "94ec476c5a037698f07622876302bdf86842bc6c0d51ddc11a31c7e972392a6e"
+    },
+    {
+      "year_month": "2023-05",
+      "source_file": "2023-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e26512fb4735c7d0ae62574f23a02226a220735a63868295fd26c8e01fd2766b"
+    },
+    {
+      "year_month": "2023-06",
+      "source_file": "2023-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "5bf23d9bfb6c7556ecee1c95a74429e30e7d0d093cfcde92fb5b0dc9f863a7c8"
+    },
+    {
+      "year_month": "2023-07",
+      "source_file": "2023-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "66ece3ffe3dfb92a5af237669c6bcbd6987e0fc83318d02983d235c98be41f88"
+    },
+    {
+      "year_month": "2023-08",
+      "source_file": "2023-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "7787acfb89e7fbece4d3172787c6fc2457f94c5bc4745a65f88f92ccec5749aa"
+    },
+    {
+      "year_month": "2023-09",
+      "source_file": "2023-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d3c163bba26af4ee297a5af80d09009253a432b61e466e845dd75e35e20a5912"
+    },
+    {
+      "year_month": "2023-10",
+      "source_file": "2023-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d71ad9334ab49cb6ab3b766fbbea4a1babd95ef3755e0012dfa8897b0847d67d"
+    },
+    {
+      "year_month": "2023-11",
+      "source_file": "2023-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "6bd20c2a1f4fa722dca86fbb96c5e9eda99b17544277067df30571e8d6763f20"
+    },
+    {
+      "year_month": "2023-12",
+      "source_file": "2023-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "cf1faeaf40ddfb9b1809108ec97f6ed36b42df87a96206164763713a1985a6c5"
+    },
+    {
+      "year_month": "2024-01",
+      "source_file": "2024-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e70d65d4e97b8ef3f65f7c9c9279647a187b001121cd159b0308f60ad1ba7ea3"
+    },
+    {
+      "year_month": "2024-02",
+      "source_file": "2024-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "22d48837c73c47a1632b4978e41654f6611e9682a2b43c7f946bf7a2dc66a022"
+    },
+    {
+      "year_month": "2024-03",
+      "source_file": "2024-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b57556eefbd987997413123d5e24346feb69c767d4d51fb287f0a8379cbfff8d"
+    },
+    {
+      "year_month": "2024-04",
+      "source_file": "2024-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "69c1398acc578cda9863b7c2ebdd692f230cfb3aaaa05bc979e3e8a25f10008d"
+    },
+    {
+      "year_month": "2024-05",
+      "source_file": "2024-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "7d006a901a7faf84f4d33f87d9bf96a67061704d83a9d504ed2066ff23b247b1"
+    },
+    {
+      "year_month": "2024-06",
+      "source_file": "2024-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d749e517734daa45a687bc734e186e63571bb95898759c191b08ebd67070810b"
+    },
+    {
+      "year_month": "2024-07",
+      "source_file": "2024-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e1425872a157ea75d446f84423d28a608160bb1a55949b279e1603c0276a7ad5"
+    },
+    {
+      "year_month": "2024-08",
+      "source_file": "2024-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "b479824199b61edb1ffc41124b1b060589521472958df2e90df330e2627e4fc8"
+    },
+    {
+      "year_month": "2024-09",
+      "source_file": "2024-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "09b30615005f26d32993e8f3f46ddffe955a60ceb70036aa2084cde4beaa3381"
+    },
+    {
+      "year_month": "2024-10",
+      "source_file": "2024-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d7c37b48503bd53c827f9d1bb14535f283de796ab08afc85881eb9e5f9db149d"
+    },
+    {
+      "year_month": "2024-11",
+      "source_file": "2024-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "517710e9ce171291f7162276b635b1fdeac6a37ddd4107247af6cdd8c6cb6e1e"
+    },
+    {
+      "year_month": "2024-12",
+      "source_file": "2024-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "8468d9f2be459b4026c6885ad1d891c9b1f96139316ef1c3b79ab05e88d123fc"
+    },
+    {
+      "year_month": "2025-01",
+      "source_file": "2025-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "70553e9c98a953e8abf64b65ba62cbff035d0e2cfc5ce8cb4386b594d03a2d5e"
+    },
+    {
+      "year_month": "2025-02",
+      "source_file": "2025-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "64a4bc546426f4372fa5a0e103506569fb5e1101de45aa9316d22d6a1a2d559d"
+    },
+    {
+      "year_month": "2025-03",
+      "source_file": "2025-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "68f5d2fb9c0f459d26c7920883ce80073dc6ba3ec4cd861495fc689e75a0e94a"
+    },
+    {
+      "year_month": "2025-04",
+      "source_file": "2025-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "e5b67f8e2dbf376553446999254cd2c58b87ed16ab717937667b9c31a3b34b2a"
+    },
+    {
+      "year_month": "2025-05",
+      "source_file": "2025-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "01c9f0dd645a76184871df74189ec42fd6b9586e39a76f2079f9016572e2e439"
+    },
+    {
+      "year_month": "2025-06",
+      "source_file": "2025-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "93ae9ba721c755656b639b6c19812d0273aecf0cb13471b123997b9163361000"
+    },
+    {
+      "year_month": "2025-07",
+      "source_file": "2025-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "91957f1a624b44d47c647498eb6a1bfd01325e7933f51a84c1831da5302097a7"
+    },
+    {
+      "year_month": "2025-08",
+      "source_file": "2025-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "a2a8d2cc9743ff3de6f8c8912d294adce40b11dd3735e0853bac73d454837d77"
+    },
+    {
+      "year_month": "2025-09",
+      "source_file": "2025-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f63da05abad00cd13e6b15ecd0bae4cd0e6e2d962ebdacbfe1c4dac15796d98d"
+    },
+    {
+      "year_month": "2025-10",
+      "source_file": "2025-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "23669dfe27f427423350437b43c013f94589f30ccec9ce0cd6b6a34b2d533a41"
+    },
+    {
+      "year_month": "2025-11",
+      "source_file": "2025-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "460478efbbd6efad0d05fad241ea84042d31694a6738ec67c92e37d9e102c212"
+    },
+    {
+      "year_month": "2025-12",
+      "source_file": "2025-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "9a1e98cc72d85f7692fb1d989575f0e35cd5b277eefdf8ad210f926f33f304a3"
+    },
+    {
+      "year_month": "2026-01",
+      "source_file": "2026-01-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f23dfd6fbbc0985d8f1c253559fdcc5d2d141df38eadea66684e802fa456c849"
+    },
+    {
+      "year_month": "2026-02",
+      "source_file": "2026-02-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "3a6d7c9495830808e3352488090affd0ec4374f5ed9d5e93e88e46c0d8102cc5"
+    },
+    {
+      "year_month": "2026-03",
+      "source_file": "2026-03-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "4045ea9fed2f4c6119a58700cc9881ebc98ddf1dfd4256eb796c7b9a368cc120"
+    },
+    {
+      "year_month": "2026-04",
+      "source_file": "2026-04-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "d1fe9e8b8078483c81befb0f5c8ff6cd08e660b8374203bf0a9c6505c791367d"
+    },
+    {
+      "year_month": "2026-05",
+      "source_file": "2026-05-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "33b9215e04e788fbea042f69d2bd77c08d61943a6969d5d3ece76d5a976d462f"
+    },
+    {
+      "year_month": "2026-06",
+      "source_file": "2026-06-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "ac5e6f67ab24d88dc80ac0cd1510ae98ef939bcbba63e68ec15c624dfc5eb379"
+    },
+    {
+      "year_month": "2026-07",
+      "source_file": "2026-07-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "3b00ce8dfd32f09638f2f269b203915baa3ae2467fb97a7a334b803d5536b86f"
+    },
+    {
+      "year_month": "2026-08",
+      "source_file": "2026-08-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "7e57347bf53ebae0f169bcac2533be18c0da104a23707ee2691ad2880c229d07"
+    },
+    {
+      "year_month": "2026-09",
+      "source_file": "2026-09-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "646cda2a36906e7a0270f3dba45078cc7f6cf02f8b0ebf7b9040be6d41b08a0f"
+    },
+    {
+      "year_month": "2026-10",
+      "source_file": "2026-10-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "faadcb9b7b9fed2d76f536a0c118272018215d539f96108d111fa5faf79ad6ed"
+    },
+    {
+      "year_month": "2026-11",
+      "source_file": "2026-11-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "f3bff8767abc35e7773fc1af1f9b7472dc5e89300d4565ded0d13b24286393e3"
+    },
+    {
+      "year_month": "2026-12",
+      "source_file": "2026-12-weather entry v3.xls",
+      "provenance": "v3_xls",
+      "sha256": "11618858fa7ec9150d9c201b3cb2b75430d3b6afe01bfd58c7321ff38e1cea0e"
+    }
+  ],
+  "exclusion_counts_by_event": {
+    "approved_recovery_selected": 4,
+    "date_rekeyed_approved": 31,
+    "excluded_duplicate_v3": 1,
+    "excluded_file": 840,
+    "footer_known": 3822,
+    "footer_unlabelled_row": 546,
+    "repeat_row": 2010,
+    "sentinel_temp_missing": 1384,
+    "spillover_row_dropped": 306,
+    "trace_row": 3752,
+    "trailing_unrecorded_dropped": 13,
+    "value_override_approved": 4
+  },
+  "open_meteo_input_sha256": "457b90e438ac7d9d7b9ea91820e71d4efda6eaa3b4e4f91faa97d5f78aa3065a",
+  "open_meteo_deliverable_sha256": "457b90e438ac7d9d7b9ea91820e71d4efda6eaa3b4e4f91faa97d5f78aa3065a",
+  "outputs": [
+    {
+      "file": "local_original_entered.csv",
+      "rows": 16607,
+      "columns": 14,
+      "first_key": "1981-07-01",
+      "last_key": "2026-12-18",
+      "sha256": "1a0458c89f524789dd633d8010541d37697fb3a8e53b81031728b25943563468"
+    },
+    {
+      "file": "local_daily.csv",
+      "rows": 16607,
+      "columns": 45,
+      "first_key": "1981-07-01",
+      "last_key": "2026-12-18",
+      "sha256": "0bc9a2db5aa4fd6f327e8f38b7f683961587aa8c2625110b2a27fa12f110fab7"
+    },
+    {
+      "file": "local_daily_simple.csv",
+      "rows": 16607,
+      "columns": 11,
+      "first_key": "1981-07-01",
+      "last_key": "2026-12-18",
+      "sha256": "faef32b498be3ce18a8f0ada4033c5e00a09eed8f038e18a7764f772a4088475"
+    },
+    {
+      "file": "local_daily_filled.csv",
+      "rows": 16607,
+      "columns": 12,
+      "first_key": "1981-07-01",
+      "last_key": "2026-12-18",
+      "sha256": "4b81251cc0139ca0c2607adb9a9ef255df5f6edcd95a86267a8d3cf19a620bd6"
+    },
+    {
+      "file": "local_daily_modelled.csv",
+      "rows": 16607,
+      "columns": 23,
+      "first_key": "1981-07-01",
+      "last_key": "2026-12-18",
+      "sha256": "c864650f0c8e44e315e198fac366de49d86cf31b44160b0ddedfa86b1eff360a"
+    },
+    {
+      "file": "local_monthly.csv",
+      "rows": 546,
+      "columns": 26,
+      "first_key": "1981-07",
+      "last_key": "2026-12",
+      "sha256": "d258941e7626fe9548362334dc5b57afdbc9681737f84a701ab464739fcbc844"
+    },
+    {
+      "file": "local_qc_log.csv",
+      "rows": 78,
+      "columns": 4,
+      "first_key": "",
+      "last_key": "",
+      "sha256": "acc4a5c9413bdc8fdc4f56a7f2dad543763169fd9613425d4beca23bea1244b9"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Minimal dependencies for scripts/export_static.py (GitHub Pages CI build).
+numpy>=2.0,<3
+pandas

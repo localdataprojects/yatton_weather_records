@@ -1,0 +1,12 @@
+# Baseline scaffold template (these keys are not currently read by scripts/*.py).
+# Note: config/settings.toml is not yet in .gitignore, so do not commit local copies.
+
+[paths]
+raw_data_dir = "raw_data"
+example_data_dir = "example_data"
+data_dir = "data"
+dev_logs_dir = "dev/logs"
+
+[runtime]
+log_level = "INFO"
+encoding = "utf-8"

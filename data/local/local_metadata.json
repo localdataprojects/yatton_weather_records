@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0.0",
+  "station": {
+    "station_id": "local",
+    "latitude": 51.389,
+    "longitude": -2.821,
+    "elevation_m": 9,
+    "archive_start_expected": "1981-06",
+    "earliest_recorded_month": "1981-07",
+    "latest_recorded_date": "2026-12-18",
+    "timezone": "Europe/London",
+    "obs_time_note_default": "approx_2000_local_variable",
+    "instrument_notes": "Max/min thermometer in a Stevenson screen and copper rain gauge, occasionally relocated within the back garden."
+  },
+  "source_workbook_count": 546,
+  "date_span": {
+    "start": "1981-07-01",
+    "end": "2026-12-18"
+  },
+  "missing_months_remaining": [
+    "1981-06"
+  ],
+  "approved_recoveries": {
+    "1997-01": {
+      "file": "1997-01-weather entry v2.xls",
+      "provenance": "v2_fallback"
+    },
+    "2006-02": {
+      "file": "2006-02-weather entry v2.xls",
+      "provenance": "v2_fallback"
+    },
+    "2019-05": {
+      "file": "2019-05-weather entry v3.ods",
+      "provenance": "v3_ods_archive"
+    },
+    "2019-07": {
+      "file": "2019-07-weather entry v3.ods",
+      "provenance": "v3_ods_archive"
+    }
+  },
+  "approved_date_rekeys": {
+    "2004-05-weather entry v3.xls": {
+      "from_year_month": "2005-05",
+      "to_year_month": "2004-05",
+      "reason": "Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls."
+    }
+  },
+  "approved_value_overrides": {
+    "1997-07-17": {
+      "source_file": "1997-07-weather entry v3.xls",
+      "trace": {
+        "expected_raw": "TRUE",
+        "corrected_value": false
+      },
+      "reason": "Approved trace/rain conflict resolution: rainfall of 0.04 in (1.02 mm) actually occurred; cleared trace flag while preserving raw entry verbatim."
+    },
+    "2011-02-04": {
+      "source_file": "2011-02-weather entry v3.xls",
+      "temp_max": {
+        "expected_raw": "42",
+        "corrected_value": 52,
+        "unit": "F"
+      },
+      "reason": "Approved typo correction: all three source copies record Min=47 F, Max=42 F; corrected Max from 42 F to 52 F (11.11 C) while preserving raw entry verbatim."
+    },
+    "2022-12-05": {
+      "source_file": "2022-12-weather entry v3.xls",
+      "trace": {
+        "expected_raw": "TRUE",
+        "corrected_value": false
+      },
+      "reason": "Approved trace/rain conflict resolution: rainfall of 0.02 in (0.51 mm) actually occurred; cleared trace flag while preserving raw entry verbatim."
+    },
+    "2023-09-26": {
+      "source_file": "2023-09-weather entry v3.xls",
+      "trace": {
+        "expected_raw": "TRUE",
+        "corrected_value": false
+      },
+      "reason": "Approved trace/rain conflict resolution: rainfall of 0.39 in (9.91 mm) actually occurred; cleared trace flag while preserving raw entry verbatim."
+    }
+  },
+  "unit_conversions": {
+    "temp_f_to_c": "(F - 32) * 5 / 9",
+    "precip_in_to_mm": "in * 25.4",
+    "metric_decimals": 2
+  },
+  "lag_convention": {
+    "status": "confirmed_gate_b",
+    "confirmed_date": "2026-12-29",
+    "temp_max_lag_days": 0,
+    "temp_min_lag_days": 0,
+    "precip_lag_days": 0,
+    "hourly_validation_completed": true,
+    "hourly_validation_note": "35 days fetched (timeformat=unixtime, ZoneInfo Europe/London) across Jan 1982, Aug 2024, and Oct 2024. Rebuilding Open-Meteo as 20:00-20:00 improved temp_min_c (r=0.9885->0.9921; Aug 2024 0.8312->0.9627) and precip_mm (r=0.9047->0.9225; Jan 1982 0.9875->0.9997). Daily Open-Meteo CSV sums UTC 00:00-23:00."
+  },
+  "completeness_rules": {
+    "status": "confirmed_stage_5",
+    "temp_max_missing_days": 15,
+    "temp_max_consecutive_missing_days": 8,
+    "precip_max_missing_days": 10,
+    "precip_max_consecutive_missing_days": 10,
+    "baseline_period": {
+      "start_year": 1991,
+      "end_year": 2020,
+      "min_valid_years_per_month": 24
+    },
+    "layer3_fill": {
+      "precip_min_om_sum_mm": 10.0,
+      "precip_scale_min": 0.5,
+      "precip_scale_max": 2.0
+    },
+    "precip_not_recorded_months": [
+      "1981-07",
+      "1981-08",
+      "1981-09"
+    ]
+  },
+  "baseline_1991_2020_coverage": {
+    "01": {
+      "temp_valid_years": 30,
+      "precip_valid_years": 30,
+      "temp_qualifies": true,
+      "precip_qualifies": true
+    },
+    "02": {
+      "temp_valid_years": 30,
+      "precip_valid_years": 30,
+      "temp_qualifies": true,
+      "precip_qualifies": true
+    },
+    "03": {
+      "temp_valid_years": 30,
+      "precip_valid_years": 30,
+      "temp_qualifies": true,
+      "precip_qualifies": true
+    },
+    "04": {
+      "temp_valid_years": 28,
+      "precip_valid_years": 30,
+      "temp_qualifies": true,
+      "precip_qualifies": true
+    },
+    "05": {
+      "temp_valid_years": 30,
+      "precip_valid_years": 30,
+      "temp_qualifies": true,
+      "precip_qualifies": true
+    },
+    "06": {
+      "temp_valid_years": 29,
+      "precip_valid_years": 30,
+      "temp_qualifies": true,
+      "precip_qualifies": true
+    },
+    "07": {
+      "temp_valid_years": 30,
+      "precip_valid_years": 30,
+      "temp_qualifies": true,
+      "precip_qualifies": true
+    },
+    "08": {
+      "temp_valid_years": 23,
+      "precip_valid_years": 30,
+      "temp_qualifies": false,
+      "precip_qualifies": true
+    },
+    "09": {
+      "temp_valid_years": 29,
+      "precip_valid_years": 30,
+      "temp_qualifies": true,
+      "precip_qualifies": true
+    },
+    "10": {
+      "temp_valid_years": 29,
+      "precip_valid_years": 30,
+      "temp_qualifies": true,
+      "precip_qualifies": true
+    },
+    "11": {
+      "temp_valid_years": 28,
+      "precip_valid_years": 30,
+      "temp_qualifies": true,
+      "precip_qualifies": true
+    },
+    "12": {
+      "temp_valid_years": 28,
+      "precip_valid_years": 30,
+      "temp_qualifies": true,
+      "precip_qualifies": true
+    }
+  },
+  "method_eras": [
+    {
+      "era_id": "era_1_xls_bool_lower",
+      "start_month": "1981-07",
+      "end_month": "2019-04",
+      "temp_unit": "F",
+      "precip_unit": "in",
+      "description": "Legacy Excel .xls V3 workbooks with lowercase dd/mm/yyyy;@ date format and boolean Trace/Repeat flags (also covers approved v2 fallback months 1997-01 and 2006-02 on Sheet1)."
+    },
+    {
+      "era_id": "era_2a_ods_bool",
+      "start_month": "2019-05",
+      "end_month": "2019-05",
+      "temp_unit": "F",
+      "precip_unit": "in",
+      "description": "LibreOffice .ods V3 workbook (recovered from archive) with ISO date-value cells and boolean Trace/Repeat flags."
+    },
+    {
+      "era_id": "era_2b_xls_bool_upper",
+      "start_month": "2019-06",
+      "end_month": "2019-06",
+      "temp_unit": "F",
+      "precip_unit": "in",
+      "description": "Excel .xls V3 workbook with uppercase DD/MM/YYYY;@ date format and boolean Trace/Repeat flags."
+    },
+    {
+      "era_id": "era_2c_ods_num",
+      "start_month": "2019-07",
+      "end_month": "2019-07",
+      "temp_unit": "F",
+      "precip_unit": "in",
+      "description": "LibreOffice .ods V3 workbook (recovered from archive) with ISO date-value cells and numeric 0/1 Trace/Repeat flags."
+    },
+    {
+      "era_id": "era_2d_xls_bool_upper",
+      "start_month": "2019-08",
+      "end_month": "2019-08",
+      "temp_unit": "F",
+      "precip_unit": "in",
+      "description": "Excel .xls V3 workbook with uppercase DD/MM/YYYY;@ date format and boolean Trace/Repeat flags."
+    },
+    {
+      "era_id": "era_3_xls_mixed_bool_num",
+      "start_month": "2019-09",
+      "end_month": "2026-12",
+      "temp_unit": "F",
+      "precip_unit": "in",
+      "description": "Excel .xls V3 workbooks with uppercase DD/MM/YYYY;@ date format and mixed boolean/numeric(0/1) Trace and Repeat flags."
+    }
+  ],
+  "known_data_quality_notes": [
+    "1981-07 to 1981-09 contain 0.00 placeholder rain values (rain gauge starts 1981-10-05).",
+    "Sharp ~-2.0 C step shift in temp_min_c bias between 2004 (+1.79 C) and 2005 (-0.27 C), coinciding with a surge in trace days (71 -> 131 -> 154); possible garden screen/gauge relocation or instrument change.",
+    "Open-Meteo transitioned from ERA5 (~25 km) to IFS (~9 km) around 2017."
+  ],
+  "open_meteo_reference": {
+    "deliverable_path": "data/open_meteo/yatton.csv",
+    "sha256": "457b90e438ac7d9d7b9ea91820e71d4efda6eaa3b4e4f91faa97d5f78aa3065a",
+    "attribution": "Weather data by Open-Meteo.com (CC BY 4.0)."
+  }
+}

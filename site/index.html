@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Yatton weather explorer</title>
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://cdn.plot.ly; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'"
+    />
+    <meta
+      name="description"
+      content="Explore 45.5 years of daily garden weather records from Yatton, North Somerset alongside Open-Meteo historical reanalysis."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script
+      src="https://cdn.plot.ly/plotly-4.4.0.min.js"
+      integrity="sha384-HCN1rBd9gj6OWLTZyn64U/kdmyhsL543FvHq0tXwzZb4Hv2bMo9XesO2ugMBEzW5"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <script type="module" src="./js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#view-root">Skip to content</a>
+
+    <div class="app-shell">
+      <header class="app-header">
+        <div class="app-eyebrow">Yatton, North Somerset</div>
+        <h1 class="app-title">Yatton weather explorer</h1>
+
+        <div class="header-bar">
+          <div class="app-subtitle" id="header-subtitle">
+            Local records · Loading archive…
+          </div>
+
+          <div class="header-controls">
+            <label class="switch-control" for="global-model-gaps">
+              <input type="checkbox" id="global-model-gaps" role="switch" />
+              <span class="switch-track" aria-hidden="true"></span>
+              <span class="switch-label">Model gaps</span>
+            </label>
+
+            <div class="segmented" role="radiogroup" aria-label="Units" id="global-units">
+              <button type="button" class="seg-btn active" role="radio" aria-checked="true" data-units="metric">
+                °C · mm
+              </button>
+              <button type="button" class="seg-btn" role="radio" aria-checked="false" data-units="imperial">
+                °F · in
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav-pills" id="nav-pills" aria-label="Explorer views">
+          <button type="button" class="nav-pill active" data-view="overview" aria-current="page">Overview</button>
+          <button type="button" class="nav-pill" data-view="year">Year</button>
+          <button type="button" class="nav-pill" data-view="month">Month</button>
+          <button type="button" class="nav-pill" data-view="day">Day</button>
+          <button type="button" class="nav-pill" data-view="heatmaps">Heatmaps</button>
+          <button type="button" class="nav-pill" data-view="trends">Trends</button>
+          <button type="button" class="nav-pill" data-view="events">Events</button>
+          <button type="button" class="nav-pill" data-view="about">About</button>
+        </nav>
+
+        <div id="global-warning-slot" role="status" aria-live="polite"></div>
+      </header>
+
+      <main id="view-root" tabindex="-1">
+        <div class="loading-state">Loading weather archive…</div>
+      </main>
+
+      <footer class="footer-provenance">
+        Local records (observed 1981–present) · Parallel context:
+        <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Weather data by Open-Meteo.com</a>
+        (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>)
+        · Read-only explorer
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0.0",
+  "station_id": "local",
+  "status": "approved_gate_c_locked",
+  "reference_mode": "local_open_meteo_era5_pre2017",
+  "reference_dataset": {
+    "path": "data/open_meteo/yatton.csv",
+    "sha256": "457b90e438ac7d9d7b9ea91820e71d4efda6eaa3b4e4f91faa97d5f78aa3065a",
+    "locked_fit_sha256": "457b90e438ac7d9d7b9ea91820e71d4efda6eaa3b4e4f91faa97d5f78aa3065a",
+    "sha256_matches_locked_fit": true,
+    "station_latitude": 51.389,
+    "station_longitude": -2.821,
+    "station_elevation_m": 9,
+    "obs_time_note": "approx_2000_local_variable",
+    "om_daily_window": "UTC 00:00-23:00",
+    "era5_to_ifs_transition_date": "2017-01-01",
+    "ifs_caveat": "Open-Meteo blends higher-resolution IFS (~9 km) from 2017-01-01 onwards; all homogenisation parameters are fitted strictly on pure ERA5 (<= 2016-12-31).",
+    "attribution": "Weather data by Open-Meteo.com (CC BY 4.0)."
+  },
+  "model": "M3b_harm1_cov_ridge",
+  "ridge_alpha": 100.0,
+  "breakpoint_date": "2005-01-01",
+  "early_era_end_date": "1983-12-09",
+  "apply_start_date": "1983-12-10",
+  "fit_window": "1984-01-01 to 2016-12-31",
+  "primary_validation_block": "2012-01-01 to 2016-12-31",
+  "anchor_direction": "post_break",
+  "kernel_weighting": "full_equal",
+  "variance_weighting": "equal_era_weights",
+  "tmax_adjustment": "none",
+  "beta_post_c": -1.672215,
+  "beta_post_se_hac": 0.041068,
+  "beta_post_ci95": [
+    -1.752709,
+    -1.591721
+  ],
+  "coefficients": {
+    "intercept": 1.024357,
+    "beta_post": -1.672215,
+    "sin1": 0.282988,
+    "post_sin1": 0.072806,
+    "cos1": -0.555844,
+    "post_cos1": 0.198896,
+    "cloud_cover_mean_pct": 0.014265,
+    "post_cloud_cover_mean_pct": 0.098763,
+    "wind_mean_kmh": 0.037199,
+    "post_wind_mean_kmh": 0.167158,
+    "wind_sin": -0.338974,
+    "post_wind_sin": 0.082861,
+    "wind_cos": 0.037266,
+    "post_wind_cos": 0.031957,
+    "rel_humidity_mean_pct": 0.15371,
+    "post_rel_humidity_mean_pct": 0.023232,
+    "dtr_om": 0.084061,
+    "post_dtr_om": -0.273086
+  },
+  "se_hac": {
+    "intercept": 0.025245,
+    "beta_post": 0.041068,
+    "sin1": 0.034515,
+    "post_sin1": 0.054061,
+    "cos1": 0.035003,
+    "post_cos1": 0.053623,
+    "cloud_cover_mean_pct": 0.022934,
+    "post_cloud_cover_mean_pct": 0.038869,
+    "wind_mean_kmh": 0.022498,
+    "post_wind_mean_kmh": 0.040469,
+    "wind_sin": 0.021765,
+    "post_wind_sin": 0.03583,
+    "wind_cos": 0.022591,
+    "post_wind_cos": 0.035816,
+    "rel_humidity_mean_pct": 0.026513,
+    "post_rel_humidity_mean_pct": 0.047047,
+    "dtr_om": 0.023476,
+    "post_dtr_om": 0.040168
+  },
+  "covariate_standardisation": {
+    "cloud_cover_mean_pct": {
+      "mean": 69.836737,
+      "std": 24.069776
+    },
+    "wind_mean_kmh": {
+      "mean": 14.928798,
+      "std": 6.482094
+    },
+    "wind_sin": {
+      "mean": -0.240374,
+      "std": 0.691315
+    },
+    "wind_cos": {
+      "mean": -0.099875,
+      "std": 0.674105
+    },
+    "rel_humidity_mean_pct": {
+      "mean": 80.814027,
+      "std": 7.884233
+    },
+    "dtr_om": {
+      "mean": 6.33875,
+      "std": 2.571774
+    }
+  },
+  "validation_summary": {
+    "n_fit": 10480,
+    "n_fit_pre": 6820,
+    "n_fit_post": 3660,
+    "lag1_rho": 0.1641,
+    "n_eff": 7525.7,
+    "nw_lag": 11,
+    "residual_sd_pre_c": 1.4324,
+    "residual_sd_post_c": 1.5181,
+    "variance_ratio_post_over_pre": 1.1233,
+    "val_2012_2016": {
+      "n": 1420,
+      "rmse": 1.5673,
+      "mae": 1.1816,
+      "bias": -0.1046
+    },
+    "ifs_2017_2026": {
+      "n": 3006,
+      "rmse": 1.613,
+      "mae": 1.2551,
+      "bias": -0.053
+    }
+  },
+  "output_file": "local_daily_homogenised.csv",
+  "output_sha256": "2ac9758e103953cc116e18c3667b41673299b4e398db5178456202010c48b2fe",
+  "row_counts": {
+    "total_rows": 16607,
+    "adjusted_rows": 6997,
+    "early_era_unadjusted_obs_rows": 802,
+    "anchor_era_unadjusted_obs_rows": 6790,
+    "repeat_unadjusted_rows": 647,
+    "missing_or_sentinel_nan_rows": 1371
+  },
+  "strict_separation_note": "Standalone companion dataset. Kept strictly separate from local_daily.csv, local_daily_simple.csv, local_daily_filled.csv, local_daily_modelled.csv, and local_monthly.csv."
+}

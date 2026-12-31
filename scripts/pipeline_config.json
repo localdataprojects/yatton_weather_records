@@ -1,0 +1,610 @@
+{
+  "schema_version": "1.0.0",
+  "station": {
+    "station_id": "local",
+    "latitude": 51.389,
+    "longitude": -2.821,
+    "elevation_m": 9,
+    "archive_start_expected": "1981-06",
+    "earliest_recorded_month": "1981-07",
+    "latest_recorded_date": "2026-12-18",
+    "timezone": "Europe/London",
+    "obs_time_note_default": "approx_2000_local_variable",
+    "instrument_notes": "Max/min thermometer in a Stevenson screen and copper rain gauge, occasionally relocated within the back garden."
+  },
+  "paths": {
+    "excel_source": "raw_data/records",
+    "open_meteo_csv": "example_data/yatton.csv",
+    "output_dirs": {
+      "local": "data/local",
+      "open_meteo": "data/open_meteo"
+    }
+  },
+  "rounding": {
+    "metric_decimals": 2
+  },
+  "open_meteo_schema_columns": [
+    "date",
+    "temp_max_c",
+    "temp_min_c",
+    "temp_mean_c",
+    "rel_humidity_mean_pct",
+    "precip_mm",
+    "snowfall_cm",
+    "precip_hours",
+    "wind_max_kmh",
+    "wind_mean_kmh",
+    "wind_gusts_max_kmh",
+    "wind_gusts_mean_kmh",
+    "wind_gusts_min_kmh",
+    "wind_dir_dominant_deg",
+    "cloud_cover_mean_pct",
+    "surface_pressure_mean_hpa",
+    "surface_pressure_max_hpa",
+    "surface_pressure_min_hpa",
+    "sunrise",
+    "sunset",
+    "daylight_hours",
+    "sunshine_hours",
+    "weather_code",
+    "summary"
+  ],
+  "original_entered_columns": [
+    "date",
+    "temp_min",
+    "temp_max",
+    "rainfall",
+    "trace",
+    "repeat",
+    "valid_flag",
+    "summary",
+    "comment",
+    "temp_unit",
+    "precip_unit",
+    "source_file",
+    "source_sheet",
+    "source_row"
+  ],
+  "audit_columns": [
+    "temp_midrange_c",
+    "raw_summary",
+    "source_file",
+    "source_sheet",
+    "source_cell_ref",
+    "raw_temp_max",
+    "raw_temp_min",
+    "raw_precip",
+    "raw_trace",
+    "raw_repeat",
+    "raw_valid_flag",
+    "raw_comment",
+    "orig_temp_unit",
+    "orig_precip_unit",
+    "is_trace",
+    "is_repeat",
+    "method_era",
+    "parse_status",
+    "obs_time_note"
+  ],
+  "file_selection": {
+    "v3_monthly_regex": "^(?P<year>\\d{4})-(?P<month>\\d{2})-weather entry v3\\.xls$",
+    "spreadsheet_extensions": [".xls", ".xlsx", ".xlsm", ".ods"],
+    "ignored_file_regexes": [
+      "(?:^|[\\s_\\-(])(v1|v2)(?:$|[\\s_\\-).])",
+      "base data",
+      "earlier weather",
+      "(trend|treand|total|average|av\\s+temp|annual\\s+figures|historic|balance)",
+      "^weather entry v3\\.xls$"
+    ],
+    "ignored_tab_keywords": ["v1", "v2", "old", "copy", "backup", "trend", "summary"],
+    "excluded_duplicate_files": {
+      "2006-02-weather entry v3.xls": "Gate A confirmed: duplicate copy of 2006-03-weather entry v3.xls (identical Min/Max/Rainfall and 2006-03-xx dates)."
+    },
+    "approved_recoveries": {
+      "1997-01": {
+        "relative_path": "archive/old v2 spreadsheets/1997-01-weather entry v2.xls",
+        "file_format": "xls",
+        "sheet_name": "Sheet1",
+        "provenance": "v2_fallback",
+        "reason": "Gate A approved exception to Guardrail 1: missing V3 file; all 3 archive copies (v2/v1) identical."
+      },
+      "2006-02": {
+        "relative_path": "archive/old v2 spreadsheets/2006-02-weather entry v2.xls",
+        "file_format": "xls",
+        "sheet_name": "Sheet1",
+        "provenance": "v2_fallback",
+        "reason": "Gate A approved exception to Guardrail 1: V3 file duplicates 2006-03; both v2 archive copies byte-identical with genuine Feb 2006 data."
+      },
+      "2019-05": {
+        "relative_path": "archive/2019-05-weather entry v3.ods",
+        "file_format": "ods",
+        "sheet_name": "Imperial",
+        "provenance": "v3_ods_archive",
+        "reason": "Gate A approved: complete V3 workbook saved in .ods format during 2019 LibreOffice transition."
+      },
+      "2019-07": {
+        "relative_path": "archive/old v2 spreadsheets/2019-07-weather entry v3.ods",
+        "file_format": "ods",
+        "sheet_name": "Imperial",
+        "provenance": "v3_ods_archive",
+        "reason": "Gate A approved: complete V3 workbook saved in .ods format during 2019 LibreOffice transition (uses numeric 0/1 flags)."
+      }
+    },
+    "approved_date_rekeys": {
+      "2004-05-weather entry v3.xls": {
+        "from_year_month": "2005-05",
+        "to_year_month": "2004-05",
+        "reason": "Gate A approved: sheet Date column mistyped as 2005-05-xx; weather matches Yatton 2004-05 and differs from 2005-05-weather entry v3.xls."
+      }
+    },
+    "approved_value_overrides": {
+      "1997-07-17": {
+        "source_file": "1997-07-weather entry v3.xls",
+        "trace": {
+          "expected_raw": "TRUE",
+          "corrected_value": false
+        },
+        "reason": "Approved trace/rain conflict resolution: rainfall of 0.04 in (1.02 mm) actually occurred; cleared trace flag while preserving raw entry verbatim."
+      },
+      "2011-02-04": {
+        "source_file": "2011-02-weather entry v3.xls",
+        "temp_max": {
+          "expected_raw": "42",
+          "corrected_value": 52,
+          "unit": "F"
+        },
+        "reason": "Approved typo correction: all three source copies record Min=47 F, Max=42 F; corrected Max from 42 F to 52 F (11.11 C) while preserving raw entry verbatim."
+      },
+      "2022-12-05": {
+        "source_file": "2022-12-weather entry v3.xls",
+        "trace": {
+          "expected_raw": "TRUE",
+          "corrected_value": false
+        },
+        "reason": "Approved trace/rain conflict resolution: rainfall of 0.02 in (0.51 mm) actually occurred; cleared trace flag while preserving raw entry verbatim."
+      },
+      "2023-09-26": {
+        "source_file": "2023-09-weather entry v3.xls",
+        "trace": {
+          "expected_raw": "TRUE",
+          "corrected_value": false
+        },
+        "reason": "Approved trace/rain conflict resolution: rainfall of 0.39 in (9.91 mm) actually occurred; cleared trace flag while preserving raw entry verbatim."
+      }
+    },
+    "drop_out_of_month_spillover": true,
+    "drop_trailing_unrecorded_in_partial_latest_month": true,
+    "known_missing_months": {
+      "1981-06": "No file exists anywhere in raw_data/records/ (archive begins July 1981)."
+    }
+  },
+  "method_eras": [
+    {
+      "era_id": "era_1_xls_bool_lower",
+      "start_month": "1981-07",
+      "end_month": "2019-04",
+      "description": "Legacy Excel .xls V3 workbooks with lowercase dd/mm/yyyy;@ date format and boolean Trace/Repeat flags (also covers approved v2 fallback months 1997-01 and 2006-02 on Sheet1).",
+      "file_format": "xls",
+      "sheet_name": "Imperial",
+      "header_row": 0,
+      "columns": {
+        "date": 0,
+        "temp_min": 1,
+        "temp_max": 2,
+        "rainfall": 3,
+        "trace": 4,
+        "repeat": 5,
+        "valid_flag": 7
+      },
+      "temp_unit": "F",
+      "precip_unit": "in",
+      "conversion": "imperial_to_metric",
+      "trace_encoding": {
+        "mode": "boolean_or_numeric_column",
+        "text_tokens": ["tr", "trace", "t", "<0.01", "<0.1", "*"]
+      },
+      "missing_day_sentinels": {
+        "zero_temp_pair_requires_valid_flag_0": true,
+        "blank_temp_is_missing": true,
+        "blank_precip_is_missing": true,
+        "text_tokens": ["-", "--", "n/a", "hol", "away", "missing", "?", "x", "*"]
+      },
+      "repeat_semantics": "Confirmed multi-day holiday span: first row (Repeat=TRUE/1, valid_flag=1) holds the extreme Max/Min covering the entire away span (verified across 638 spans vs Open-Meteo: r=0.9662/0.9393 vs span vs 0.9265/0.8963 vs day 1), while subsequent days carry 0/0 and valid_flag=0; rainfall is typically split across the span (span sum r=0.8039 vs OM).",
+      "away_period_rain_convention": "mixed_equal_split_all_zero_and_lumps",
+      "dry_zero_rule": "explicit_zero_is_dry",
+      "summary_column": null,
+      "comment_column": null,
+      "footer_rules": {
+        "known_labels": [
+          "minimum",
+          "maximum",
+          "highest minimum",
+          "lowest maximum",
+          "average temperature",
+          "total rainfall",
+          "wettest day"
+        ],
+        "exclude_unlabelled_numeric_rows": true
+      }
+    },
+    {
+      "era_id": "era_2a_ods_bool",
+      "start_month": "2019-05",
+      "end_month": "2019-05",
+      "description": "LibreOffice .ods V3 workbook (recovered from archive) with ISO date-value cells and boolean Trace/Repeat flags.",
+      "file_format": "ods",
+      "sheet_name": "Imperial",
+      "header_row": 0,
+      "columns": {
+        "date": 0,
+        "temp_min": 1,
+        "temp_max": 2,
+        "rainfall": 3,
+        "trace": 4,
+        "repeat": 5,
+        "valid_flag": 7
+      },
+      "temp_unit": "F",
+      "precip_unit": "in",
+      "conversion": "imperial_to_metric",
+      "trace_encoding": {
+        "mode": "boolean_or_numeric_column",
+        "text_tokens": ["tr", "trace", "t", "<0.01", "<0.1", "*"]
+      },
+      "missing_day_sentinels": {
+        "zero_temp_pair_requires_valid_flag_0": true,
+        "blank_temp_is_missing": true,
+        "blank_precip_is_missing": true,
+        "text_tokens": ["-", "--", "n/a", "hol", "away", "missing", "?", "x", "*"]
+      },
+      "repeat_semantics": "Confirmed multi-day holiday span: first row (Repeat=TRUE/1, valid_flag=1) holds the extreme Max/Min covering the entire away span; subsequent days carry 0/0 and valid_flag=0; rainfall is typically split across the span.",
+      "away_period_rain_convention": "mixed_equal_split_all_zero_and_lumps",
+      "dry_zero_rule": "explicit_zero_is_dry",
+      "summary_column": null,
+      "comment_column": null,
+      "footer_rules": {
+        "known_labels": [
+          "minimum",
+          "maximum",
+          "highest minimum",
+          "lowest maximum",
+          "average temperature",
+          "total rainfall",
+          "wettest day"
+        ],
+        "exclude_unlabelled_numeric_rows": true
+      }
+    },
+    {
+      "era_id": "era_2b_xls_bool_upper",
+      "start_month": "2019-06",
+      "end_month": "2019-06",
+      "description": "Excel .xls V3 workbook with uppercase DD/MM/YYYY;@ date format and boolean Trace/Repeat flags.",
+      "file_format": "xls",
+      "sheet_name": "Imperial",
+      "header_row": 0,
+      "columns": {
+        "date": 0,
+        "temp_min": 1,
+        "temp_max": 2,
+        "rainfall": 3,
+        "trace": 4,
+        "repeat": 5,
+        "valid_flag": 7
+      },
+      "temp_unit": "F",
+      "precip_unit": "in",
+      "conversion": "imperial_to_metric",
+      "trace_encoding": {
+        "mode": "boolean_or_numeric_column",
+        "text_tokens": ["tr", "trace", "t", "<0.01", "<0.1", "*"]
+      },
+      "missing_day_sentinels": {
+        "zero_temp_pair_requires_valid_flag_0": true,
+        "blank_temp_is_missing": true,
+        "blank_precip_is_missing": true,
+        "text_tokens": ["-", "--", "n/a", "hol", "away", "missing", "?", "x", "*"]
+      },
+      "repeat_semantics": "Confirmed multi-day holiday span: first row (Repeat=TRUE/1, valid_flag=1) holds the extreme Max/Min covering the entire away span; subsequent days carry 0/0 and valid_flag=0; rainfall is typically split across the span.",
+      "away_period_rain_convention": "mixed_equal_split_all_zero_and_lumps",
+      "dry_zero_rule": "explicit_zero_is_dry",
+      "summary_column": null,
+      "comment_column": null,
+      "footer_rules": {
+        "known_labels": [
+          "minimum",
+          "maximum",
+          "highest minimum",
+          "lowest maximum",
+          "average temperature",
+          "total rainfall",
+          "wettest day"
+        ],
+        "exclude_unlabelled_numeric_rows": true
+      }
+    },
+    {
+      "era_id": "era_2c_ods_num",
+      "start_month": "2019-07",
+      "end_month": "2019-07",
+      "description": "LibreOffice .ods V3 workbook (recovered from archive) with ISO date-value cells and numeric 0/1 Trace/Repeat flags.",
+      "file_format": "ods",
+      "sheet_name": "Imperial",
+      "header_row": 0,
+      "columns": {
+        "date": 0,
+        "temp_min": 1,
+        "temp_max": 2,
+        "rainfall": 3,
+        "trace": 4,
+        "repeat": 5,
+        "valid_flag": 7
+      },
+      "temp_unit": "F",
+      "precip_unit": "in",
+      "conversion": "imperial_to_metric",
+      "trace_encoding": {
+        "mode": "boolean_or_numeric_column",
+        "text_tokens": ["tr", "trace", "t", "<0.01", "<0.1", "*"]
+      },
+      "missing_day_sentinels": {
+        "zero_temp_pair_requires_valid_flag_0": true,
+        "blank_temp_is_missing": true,
+        "blank_precip_is_missing": true,
+        "text_tokens": ["-", "--", "n/a", "hol", "away", "missing", "?", "x", "*"]
+      },
+      "repeat_semantics": "Confirmed multi-day holiday span: first row (Repeat=TRUE/1, valid_flag=1) holds the extreme Max/Min covering the entire away span; subsequent days carry 0/0 and valid_flag=0; rainfall is typically split across the span.",
+      "away_period_rain_convention": "mixed_equal_split_all_zero_and_lumps",
+      "dry_zero_rule": "explicit_zero_is_dry",
+      "summary_column": null,
+      "comment_column": null,
+      "footer_rules": {
+        "known_labels": [
+          "minimum",
+          "maximum",
+          "highest minimum",
+          "lowest maximum",
+          "average temperature",
+          "total rainfall",
+          "wettest day"
+        ],
+        "exclude_unlabelled_numeric_rows": true
+      }
+    },
+    {
+      "era_id": "era_2d_xls_bool_upper",
+      "start_month": "2019-08",
+      "end_month": "2019-08",
+      "description": "Excel .xls V3 workbook with uppercase DD/MM/YYYY;@ date format and boolean Trace/Repeat flags.",
+      "file_format": "xls",
+      "sheet_name": "Imperial",
+      "header_row": 0,
+      "columns": {
+        "date": 0,
+        "temp_min": 1,
+        "temp_max": 2,
+        "rainfall": 3,
+        "trace": 4,
+        "repeat": 5,
+        "valid_flag": 7
+      },
+      "temp_unit": "F",
+      "precip_unit": "in",
+      "conversion": "imperial_to_metric",
+      "trace_encoding": {
+        "mode": "boolean_or_numeric_column",
+        "text_tokens": ["tr", "trace", "t", "<0.01", "<0.1", "*"]
+      },
+      "missing_day_sentinels": {
+        "zero_temp_pair_requires_valid_flag_0": true,
+        "blank_temp_is_missing": true,
+        "blank_precip_is_missing": true,
+        "text_tokens": ["-", "--", "n/a", "hol", "away", "missing", "?", "x", "*"]
+      },
+      "repeat_semantics": "Confirmed multi-day holiday span: first row (Repeat=TRUE/1, valid_flag=1) holds the extreme Max/Min covering the entire away span; subsequent days carry 0/0 and valid_flag=0; rainfall is typically split across the span.",
+      "away_period_rain_convention": "mixed_equal_split_all_zero_and_lumps",
+      "dry_zero_rule": "explicit_zero_is_dry",
+      "summary_column": null,
+      "comment_column": null,
+      "footer_rules": {
+        "known_labels": [
+          "minimum",
+          "maximum",
+          "highest minimum",
+          "lowest maximum",
+          "average temperature",
+          "total rainfall",
+          "wettest day"
+        ],
+        "exclude_unlabelled_numeric_rows": true
+      }
+    },
+    {
+      "era_id": "era_3_xls_mixed_bool_num",
+      "start_month": "2019-09",
+      "end_month": "2026-12",
+      "description": "Excel .xls V3 workbooks with uppercase DD/MM/YYYY;@ date format and mixed boolean/numeric(0/1) Trace and Repeat flags.",
+      "file_format": "xls",
+      "sheet_name": "Imperial",
+      "header_row": 0,
+      "columns": {
+        "date": 0,
+        "temp_min": 1,
+        "temp_max": 2,
+        "rainfall": 3,
+        "trace": 4,
+        "repeat": 5,
+        "valid_flag": 7
+      },
+      "temp_unit": "F",
+      "precip_unit": "in",
+      "conversion": "imperial_to_metric",
+      "trace_encoding": {
+        "mode": "boolean_or_numeric_column",
+        "text_tokens": ["tr", "trace", "t", "<0.01", "<0.1", "*"]
+      },
+      "missing_day_sentinels": {
+        "zero_temp_pair_requires_valid_flag_0": true,
+        "blank_temp_is_missing": true,
+        "blank_precip_is_missing": true,
+        "text_tokens": ["-", "--", "n/a", "hol", "away", "missing", "?", "x", "*"]
+      },
+      "repeat_semantics": "Confirmed multi-day holiday span: first row (Repeat=TRUE/1, valid_flag=1) holds the extreme Max/Min covering the entire away span (verified across 638 spans vs Open-Meteo: r=0.9662/0.9393 vs span vs 0.9265/0.8963 vs day 1), while subsequent days carry 0/0 and valid_flag=0; rainfall is typically split across the span (span sum r=0.8039 vs OM).",
+      "away_period_rain_convention": "mixed_equal_split_all_zero_and_lumps",
+      "dry_zero_rule": "explicit_zero_is_dry",
+      "summary_column": null,
+      "comment_column": null,
+      "footer_rules": {
+        "known_labels": [
+          "minimum",
+          "maximum",
+          "highest minimum",
+          "lowest maximum",
+          "average temperature",
+          "total rainfall",
+          "wettest day"
+        ],
+        "exclude_unlabelled_numeric_rows": true
+      }
+    }
+  ],
+  "prototype_years": [1982, 1997, 2004, 2006, 2011, 2017, 2019, 2023, 2024, 2026],
+  "gate_b_lag_convention": {
+    "status": "confirmed_gate_b",
+    "confirmed_date": "2026-12-29",
+    "temp_max_lag_days": 0,
+    "temp_min_lag_days": 0,
+    "precip_lag_days": 0,
+    "hourly_validation_completed": true,
+    "hourly_validation_note": "35 days fetched (timeformat=unixtime, ZoneInfo Europe/London) across Jan 1982, Aug 2024, and Oct 2024. Rebuilding Open-Meteo as 20:00-20:00 improved temp_min_c (r=0.9885->0.9921; Aug 2024 0.8312->0.9627) and precip_mm (r=0.9047->0.9225; Jan 1982 0.9875->0.9997). Daily Open-Meteo CSV sums UTC 00:00-23:00."
+  },
+  "qc_thresholds": {
+    "status": "confirmed_stage_4",
+    "min_gt_max_flag": true,
+    "temp_abs_max_c": 42.0,
+    "temp_abs_min_c": -20.0,
+    "day_to_day_temp_jump_c": 15.0,
+    "temp_vs_om_diff_c": 6.0,
+    "precip_max_mm_day": 100.0,
+    "precip_decimal_shift_ratio": 8.0,
+    "precip_decimal_shift_min_mm": 20.0,
+    "precip_vs_om_abs_diff_mm": 25.0,
+    "post_gap_accum_min_mm": 10.0,
+    "post_gap_accum_om_ratio": 2.0,
+    "forward_fill_consecutive_days": 2,
+    "flag_storage": "semicolon_delimited_multi_flag",
+    "continuity": {
+      "rolling_trace_zero_window_months": 12,
+      "step_shift_temp_bias_c": 0.5,
+      "era5_to_ifs_transition_year": 2017
+    }
+  },
+  "completeness_rules": {
+    "status": "confirmed_stage_5",
+    "temp_max_missing_days": 15,
+    "temp_max_consecutive_missing_days": 8,
+    "precip_max_missing_days": 10,
+    "precip_max_consecutive_missing_days": 10,
+    "baseline_period": {
+      "start_year": 1991,
+      "end_year": 2020,
+      "min_valid_years_per_month": 24
+    },
+    "layer3_fill": {
+      "precip_min_om_sum_mm": 10.0,
+      "precip_scale_min": 0.5,
+      "precip_scale_max": 2.0
+    },
+    "precip_not_recorded_months": ["1981-07", "1981-08", "1981-09"]
+  },
+  "open_meteo_deliverable": {
+    "copy_to_deliverable": true,
+    "place_id": "yatton",
+    "filename": "yatton.csv",
+    "attribution": "Weather data by Open-Meteo.com (CC BY 4.0)."
+  },
+  "homogenisation_2004_shift": {
+    "status": "approved_gate_c_locked",
+    "approved_date": "2026-12-30",
+    "reference_mode": "local_open_meteo_era5_pre2017",
+    "reference_path": "data/open_meteo/yatton.csv",
+    "reference_sha256": "457b90e438ac7d9d7b9ea91820e71d4efda6eaa3b4e4f91faa97d5f78aa3065a",
+    "model": "M3b_harm1_cov_ridge",
+    "ridge_alpha": 100.0,
+    "breakpoint_date": "2005-01-01",
+    "early_era_end_date": "1983-12-09",
+    "apply_start_date": "1983-12-10",
+    "fit_window_start": "1984-01-01",
+    "fit_window_end": "2016-12-31",
+    "primary_validation_start": "2012-01-01",
+    "primary_validation_end": "2016-12-31",
+    "anchor_direction": "post_break",
+    "kernel_weighting": "full_equal",
+    "variance_weighting": "equal_era_weights",
+    "tmax_adjustment": "none",
+    "beta_post_c": -1.672215,
+    "beta_post_se_hac": 0.041068,
+    "beta_post_ci95": [-1.752709, -1.591721],
+    "coefficients": {
+      "intercept": 1.024357,
+      "beta_post": -1.672215,
+      "sin1": 0.282988,
+      "post_sin1": 0.072806,
+      "cos1": -0.555844,
+      "post_cos1": 0.198896,
+      "cloud_cover_mean_pct": 0.014265,
+      "post_cloud_cover_mean_pct": 0.098763,
+      "wind_mean_kmh": 0.037199,
+      "post_wind_mean_kmh": 0.167158,
+      "wind_sin": -0.338974,
+      "post_wind_sin": 0.082861,
+      "wind_cos": 0.037266,
+      "post_wind_cos": 0.031957,
+      "rel_humidity_mean_pct": 0.15371,
+      "post_rel_humidity_mean_pct": 0.023232,
+      "dtr_om": 0.084061,
+      "post_dtr_om": -0.273086
+    },
+    "se_hac": {
+      "intercept": 0.025245,
+      "beta_post": 0.041068,
+      "sin1": 0.034515,
+      "post_sin1": 0.054061,
+      "cos1": 0.035003,
+      "post_cos1": 0.053623,
+      "cloud_cover_mean_pct": 0.022934,
+      "post_cloud_cover_mean_pct": 0.038869,
+      "wind_mean_kmh": 0.022498,
+      "post_wind_mean_kmh": 0.040469,
+      "wind_sin": 0.021765,
+      "post_wind_sin": 0.03583,
+      "wind_cos": 0.022591,
+      "post_wind_cos": 0.035816,
+      "rel_humidity_mean_pct": 0.026513,
+      "post_rel_humidity_mean_pct": 0.047047,
+      "dtr_om": 0.023476,
+      "post_dtr_om": 0.040168
+    },
+    "covariate_standardisation": {
+      "cloud_cover_mean_pct": {"mean": 69.836737, "std": 24.069776},
+      "wind_mean_kmh": {"mean": 14.928798, "std": 6.482094},
+      "wind_sin": {"mean": -0.240374, "std": 0.691315},
+      "wind_cos": {"mean": -0.099875, "std": 0.674105},
+      "rel_humidity_mean_pct": {"mean": 80.814027, "std": 7.884233},
+      "dtr_om": {"mean": 6.33875, "std": 2.571774}
+    },
+    "validation_summary": {
+      "n_fit": 10480,
+      "n_fit_pre": 6820,
+      "n_fit_post": 3660,
+      "lag1_rho": 0.1641,
+      "n_eff": 7525.7,
+      "nw_lag": 11,
+      "residual_sd_pre_c": 1.4324,
+      "residual_sd_post_c": 1.5181,
+      "variance_ratio_post_over_pre": 1.1233,
+      "val_2012_2016": {"n": 1420, "rmse": 1.5673, "mae": 1.1816, "bias": -0.1046},
+      "ifs_2017_2026": {"n": 3006, "rmse": 1.613, "mae": 1.2551, "bias": -0.053}
+    }
+  }
+}

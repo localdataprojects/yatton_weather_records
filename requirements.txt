@@ -1,0 +1,8 @@
+# Runtime dependencies (one package per line).
+# Development tools (pytest, ruff) are declared under [project.optional-dependencies].dev in pyproject.toml.
+numpy>=2.0,<3
+xlrd==2.0.1
+pandas
+plotly
+requests
+streamlit

@@ -1,0 +1,42 @@
+# Local-only development and source data directories
+dev/
+example_data/
+raw_data/
+
+# Python artefacts
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Temporary atomic-write leftovers
+*.part
+*.tmp
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Local dashboard runtime files
+.dashboard.conf
+.dashboard.pid
+streamlit.log
+
+# Local configuration overrides
+config/settings.toml
+
+# Generated static site data (built deterministically by scripts/export_static.py)
+site/data/

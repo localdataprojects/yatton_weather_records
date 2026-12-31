@@ -1,0 +1,4 @@
+# Optional export dependencies for PDF reports, A5 booklets, and 3:4 PNG carousels.
+reportlab
+pillow
+kaleido
