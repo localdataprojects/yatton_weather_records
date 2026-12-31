@@ -79,8 +79,77 @@ def _atomic_write_json(path: Path, payload: Any) -> tuple[int, int]:
     return len(raw_bytes), gz_bytes
 
 
+def _extract_brace_group(text: str, start: int) -> tuple[str, int] | None:
+    """Extract a balanced {...} group starting at index `start`, or return None."""
+    if start >= len(text) or text[start] != "{":
+        return None
+    depth = 0
+    for idx in range(start, len(text)):
+        if text[idx] == "{":
+            depth += 1
+        elif text[idx] == "}":
+            depth -= 1
+            if depth == 0:
+                return text[start + 1 : idx], idx + 1
+    return None
+
+
+def _format_math_plain(expr: str) -> str:
+    """Convert the small LaTeX math subset used in docs/ into readable safe HTML."""
+    s = html.escape(expr.strip(), quote=True)
+    # Replace \text{...} with inner literal text (unescaping \_ inside).
+    while "\\text{" in s:
+        pos = s.index("\\text{")
+        grp = _extract_brace_group(s, pos + 5)
+        if grp is None:
+            break
+        inner, end = grp
+        s = s[:pos] + inner.replace("\\_", "_") + s[end:]
+    # Replace \frac{num}{den} with readable inline fraction.
+    while "\\frac{" in s:
+        pos = s.index("\\frac{")
+        num_grp = _extract_brace_group(s, pos + 5)
+        if num_grp is None:
+            break
+        num, after_num = num_grp
+        den_grp = _extract_brace_group(s, after_num)
+        if den_grp is None:
+            break
+        den, end = den_grp
+        s = s[:pos] + f"({num}) / ({den})" + s[end:]
+    # Simplify \sum_{sub}^{sup} and \sum_{sub} to Unicode summation notation.
+    s = re.sub(
+        r"\\sum_\{([^}]+)\}\^\{([^}]+)\}",
+        r"∑(\1 to \2) ",
+        s,
+    )
+    while "\\sum_{" in s:
+        pos = s.index("\\sum_{")
+        grp = _extract_brace_group(s, pos + 5)
+        if grp is None:
+            break
+        sub, end = grp
+        s = s[:pos] + f"∑({sub}) " + s[end:]
+    # Render superscripts and subscripts before unescaping literal braces.
+    s = re.sub(r"\^\{([^}]+)\}", r"<sup>\1</sup>", s)
+    s = re.sub(r"([A-Za-z])_([A-Za-z0-9])\b", r"\1<sub>\2</sub>", s)
+    for latex, repl in (
+        ("\\varepsilon", "ε"),
+        ("\\ge", "≥"),
+        ("\\le", "≤"),
+        ("\\times", "×"),
+        ("\\in", "∈"),
+        ("\\dots", "…"),
+        ("\\{", "{"),
+        ("\\}", "}"),
+        ("\\_", "_"),
+    ):
+        s = s.replace(latex, repl)
+    return s.replace(" - ", " − ")
+
+
 def _inline_md(text: str) -> str:
-    """Escape HTML and render a safe inline Markdown subset (code, bold, italic, links)."""
+    """Escape HTML and render a safe inline Markdown subset (code, math, bold, italic, links)."""
     escaped = html.escape(text, quote=True)
     code_spans: list[str] = []
 
@@ -90,6 +159,15 @@ def _inline_md(text: str) -> str:
         return f"\x00CODE{idx}\x00"
 
     escaped = re.sub(r"`([^`]+)`", _stash_code, escaped)
+
+    # Stash inline $...$ math before emphasis passes so symbols like _ or * stay intact.
+    def _stash_math(match: re.Match[str]) -> str:
+        idx = len(code_spans)
+        raw_expr = html.unescape(match.group(1))
+        code_spans.append(f'<span class="guide-math">{_format_math_plain(raw_expr)}</span>')
+        return f"\x00CODE{idx}\x00"
+
+    escaped = re.sub(r"(?<!\$)\$(?!\$)([^$\n]+?)(?<!\$)\$(?!\$)", _stash_math, escaped)
 
     # Alternate bold and italic passes so either may nest inside the other.
     for _ in range(2):
@@ -112,7 +190,7 @@ def _inline_md(text: str) -> str:
 
 
 def render_markdown_safe(md_text: str) -> str:
-    """Convert docs/general_user_guide.md into safe semantic HTML without third-party deps."""
+    """Convert published docs/ Markdown into safe semantic HTML without third-party deps."""
     lines = md_text.replace("\r\n", "\n").split("\n")
     out: list[str] = []
     list_stack: list[tuple[int, str]] = []
@@ -194,6 +272,12 @@ def render_markdown_safe(md_text: str) -> str:
             i += 1
             continue
 
+        if stripped.startswith("$$") and stripped.endswith("$$") and len(stripped) > 4:
+            _close_lists()
+            out.append(f'<p class="guide-formula">{_format_math_plain(stripped[2:-2])}</p>')
+            i += 1
+            continue
+
         if stripped.startswith("> "):
             _close_lists()
             out.append(f"<blockquote><p>{_inline_md(stripped[2:].strip())}</p></blockquote>")
@@ -218,7 +302,7 @@ def render_markdown_safe(md_text: str) -> str:
             nxt = lines[i + 1].strip()
             if (
                 not nxt
-                or nxt.startswith(("#", "- ", "* ", "> ", "|"))
+                or nxt.startswith(("#", "- ", "* ", "> ", "|", "$$"))
                 or re.match(r"^\d+\.\s+", nxt)
                 or re.fullmatch(r"-{3,}|\*{3,}", nxt)
             ):
@@ -355,6 +439,18 @@ def _build_meta(src: dict[str, Any], d0: date) -> tuple[dict[str, Any], dict[str
 
     guide_md = ec.load_user_guide()
     guide_html = render_markdown_safe(guide_md) if guide_md else ""
+    guide_annexes: list[dict[str, str]] = []
+    for entry in ec.METHODOLOGICAL_ANNEXES:
+        annex_md = ec.load_doc_markdown(entry["filename"])
+        if annex_md:
+            guide_annexes.append(
+                {
+                    "id": entry["id"],
+                    "title": entry["title"],
+                    "summary_label": entry["summary_label"],
+                    "html": render_markdown_safe(annex_md),
+                }
+            )
 
     meta = {
         "d0": d0.isoformat(),
@@ -419,6 +515,7 @@ def _build_meta(src: dict[str, Any], d0: date) -> tuple[dict[str, Any], dict[str
             },
         ],
         "user_guide_html": guide_html,
+        "guide_annexes": guide_annexes,
     }
     return meta, sky_map
 

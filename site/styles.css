@@ -812,6 +812,22 @@ details.expander summary:focus-visible {
   background: var(--surface);
 }
 
+.expander-body .guide-formula {
+  margin: 0.45rem 0;
+  padding: 0.45rem 0.7rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.82rem;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.expander-body .guide-math {
+  font-style: italic;
+}
+
 /* Loading & footer */
 .loading-state {
   padding: 2rem 0;

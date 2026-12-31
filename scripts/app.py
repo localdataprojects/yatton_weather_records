@@ -18,7 +18,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 SCRIPTS_DIR = Path(__file__).resolve().parent
-USER_GUIDE_PATH = SCRIPTS_DIR.parent / "docs" / "general_user_guide.md"
+USER_GUIDE_PATH = SCRIPTS_DIR.parent / "docs" / "00_general_user_guide.md"
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 

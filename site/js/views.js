@@ -1823,5 +1823,16 @@ export function renderAbout(root, ctx, data) {
   guideExp.innerHTML = `<summary>Read the general user guide</summary><div class="expander-body">${bodyHtml}</div>`;
   frag.appendChild(guideExp);
 
+  const annexes = Array.isArray(meta.guide_annexes) ? meta.guide_annexes : [];
+  if (annexes.length > 0) {
+    frag.appendChild(el("h4", "", "Methodological annexes"));
+    for (const annex of annexes) {
+      const exp = el("details", "expander");
+      if (annex.id) exp.id = annex.id;
+      exp.innerHTML = `<summary>${esc(annex.summary_label || annex.title || "Read annex")}</summary><div class="expander-body">${annex.html || ""}</div>`;
+      frag.appendChild(exp);
+    }
+  }
+
   commitView(root, frag);
 }

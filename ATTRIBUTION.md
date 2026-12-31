@@ -18,7 +18,7 @@ Reference historical weather data stored in `data/open_meteo/yatton.csv` (`1940-
 
 ### Upstream reanalysis and forecast models
 
-Because `scripts/weather_client.py` queries the default Historical Weather API archive endpoint without an explicit `models=` parameter (and `data/open_meteo/yatton.csv` does not store a per-row model identifier), model attribution below reflects Open-Meteo's Historical Weather API archive blend as documented in this repository's transition checks (`scripts/pipeline_config.json`, `scripts/qc_station.py`, and `docs/homogenisation_2004_shift.md`):
+Because `scripts/weather_client.py` queries the default Historical Weather API archive endpoint without an explicit `models=` parameter (and `data/open_meteo/yatton.csv` does not store a per-row model identifier), model attribution below reflects Open-Meteo's Historical Weather API archive blend as documented in this repository's transition checks (`scripts/pipeline_config.json`, `scripts/qc_station.py`, and `docs/02_annex_homogenisation_2004_shift.md`):
 
 - **ERA5 (~25 km, through `2016-12-31`):**
   > Contains modified Copernicus Climate Change Service information 1940–2026. Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains.

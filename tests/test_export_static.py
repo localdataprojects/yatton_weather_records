@@ -65,6 +65,33 @@ def test_render_markdown_safe_nested_emphasis_code_and_lists() -> None:
     assert out.count("</ul>") == 2
 
 
+def test_render_markdown_safe_math_and_annex_loading() -> None:
+    md = (
+        "Maintain $n_s(y)$ with $\\varepsilon = 10^{-9}$ and "
+        "$c \\in \\{\\text{warm}, \\text{cold}\\}$.\n\n"
+        "$$\\text{decade\\_index} = \\frac{\\sum_{y \\in \\text{decade}} "
+        "\\text{compensated\\_score}(y)}{\\sum_{y \\in \\text{decade}} "
+        "\\text{active\\_slots}(y)}$$\n"
+    )
+    out = es.render_markdown_safe(md)
+    assert "n<sub>s</sub>(y)" in out
+    assert "ε = 10<sup>-9</sup>" in out
+    assert "c ∈ {warm, cold}" in out
+    assert 'class="guide-formula"' in out
+    assert "decade_index =" in out
+    assert "\\text{" not in out
+    assert "$$" not in out
+
+    assert len(ec.METHODOLOGICAL_ANNEXES) == 3
+    for entry in ec.METHODOLOGICAL_ANNEXES:
+        doc = ec.load_doc_markdown(entry["filename"])
+        assert doc is not None
+        rendered = es.render_markdown_safe(doc)
+        assert rendered
+        assert "$$" not in rendered
+        assert "\\text{" not in rendered
+
+
 def test_encode_and_rank_hist_exact_ties() -> None:
     s = pd.Series([10.56, 10.56, 10.52, float("nan"), 11.0, 0.0, -0.0])
     hist = es._encode_rank_hist(s, 2)

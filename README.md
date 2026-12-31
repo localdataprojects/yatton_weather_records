@@ -93,11 +93,12 @@ Convenience wrappers: `./update_data.sh` (rebuilds core, Open-Meteo, and homogen
 
 ## Documentation
 
-- [docs/general_user_guide.md](docs/general_user_guide.md) — plain-English guide to the archive, quality checks, quirks, and all eight explorer views (also embedded on the `About` tab).
-- [docs/phase1_data_dictionary.md](docs/phase1_data_dictionary.md) — complete column-by-column guide to every CSV and JSON file in `data/`.
-- [docs/homogenisation_2004_shift.md](docs/homogenisation_2004_shift.md) — analysis and locked model (`M3b_harm1_cov_ridge`) for the 2004–2005 night-time minimum relocation shift.
-- [docs/record_breaking_weather_methodology.md](docs/record_breaking_weather_methodology.md) — methodology for the record-breaking weather index on the `Trends` tab.
-- [docs/observer_notes_and_data_entry_guide.md](docs/observer_notes_and_data_entry_guide.md) — Markdown edition of the observer's recording notes (coordinates rounded to village-level precision) and original Excel data-entry instructions.
+Published documentation lives in `docs/`, led by the general user guide with detailed reference and methodological annexes:
+
+- [docs/00_general_user_guide.md](docs/00_general_user_guide.md) — **overview:** plain-English guide to the archive, quality checks, quirks, and all eight explorer views (also embedded on the `About` tab).
+- [docs/01_annex_data_dictionary.md](docs/01_annex_data_dictionary.md) — **Annex 1:** complete column-by-column guide to every CSV and JSON file in `data/`.
+- [docs/02_annex_homogenisation_2004_shift.md](docs/02_annex_homogenisation_2004_shift.md) — **Annex 2:** analysis and locked model (`M3b_harm1_cov_ridge`) for the 2004–2005 night-time minimum relocation shift.
+- [docs/03_annex_record_breaking_weather.md](docs/03_annex_record_breaking_weather.md) — **Annex 3:** methodology for the record-breaking weather index on the `Trends` tab.
 - [ATTRIBUTION.md](ATTRIBUTION.md) — full Open-Meteo, Copernicus C3S, ECMWF IFS, Plotly.js, and dependency attribution notices.
 - [CHANGELOG.md](CHANGELOG.md) — repository changelog.
 

@@ -32,7 +32,28 @@ UI_RAIN_COLORSCALE = [
 ]
 HOMOG_ADJUST_START = date(1983, 12, 10)
 HOMOG_ADJUST_END = date(2004, 12, 31)
-USER_GUIDE_PATH = SCRIPTS_DIR.parent / "docs" / "general_user_guide.md"
+DOCS_DIR = SCRIPTS_DIR.parent / "docs"
+USER_GUIDE_PATH = DOCS_DIR / "00_general_user_guide.md"
+METHODOLOGICAL_ANNEXES: tuple[dict[str, str], ...] = (
+    {
+        "id": "annex-1",
+        "title": "Annex 1: Data dictionary",
+        "summary_label": "Read Annex 1: Data dictionary",
+        "filename": "01_annex_data_dictionary.md",
+    },
+    {
+        "id": "annex-2",
+        "title": "Annex 2: Homogenisation of the 2004–2005 shift",
+        "summary_label": "Read Annex 2: Homogenisation of the 2004–2005 shift",
+        "filename": "02_annex_homogenisation_2004_shift.md",
+    },
+    {
+        "id": "annex-3",
+        "title": "Annex 3: Record-breaking weather methodology",
+        "summary_label": "Read Annex 3: Record-breaking weather methodology",
+        "filename": "03_annex_record_breaking_weather.md",
+    },
+)
 MODEL_GAPS_ON_NOTICE = (
     'Temperature extremes and rainfall totals recorded after multi-day "away" periods '
     "are now assigned to individual days based on when Open-Meteo data says these "
@@ -664,6 +685,11 @@ def load_user_guide(path: Path = USER_GUIDE_PATH) -> str | None:
         return path.read_text(encoding="utf-8")
     except OSError:
         return None
+
+
+def load_doc_markdown(filename: str, docs_dir: Path = DOCS_DIR) -> str | None:
+    """Read a documentation Markdown file from docs/, or return None if unavailable."""
+    return load_user_guide(docs_dir / filename)
 
 
 def format_about_count(value: int) -> str:
